@@ -16,8 +16,9 @@ import { readFile, writeFile, mkdir } from 'node:fs/promises'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { seoHome, seoBrand, seoProductsPage, seoProducts, seoReturnPolicy } from '../src/data/seo.js'
-import { organizationJsonLd, websiteJsonLd, productJsonLd, aboutPageJsonLd, itemListJsonLd } from '../src/data/jsonld.js'
+import { organizationJsonLd, websiteJsonLd, productJsonLd, aboutPageJsonLd, itemListJsonLd, faqPageJsonLd } from '../src/data/jsonld.js'
 import { productsCore } from '../src/data/productsCore.js'
+import { returnPolicyFaq } from '../src/data/faq.js'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
 const DIST = join(__dirname, '..', 'dist')
@@ -37,7 +38,7 @@ const ROUTES = [
   { path: '/products/bright', ...seoProducts.bright, jsonLd: productJsonLd(productById('bright'), seoProducts.bright.image) },
   { path: '/products/decaf', ...seoProducts.decaf, jsonLd: productJsonLd(productById('decaf'), seoProducts.decaf.image) },
   { path: '/products/daily', ...seoProducts.daily, jsonLd: productJsonLd(productById('daily'), seoProducts.daily.image) },
-  { path: '/return-policy', ...seoReturnPolicy },
+  { path: '/return-policy', ...seoReturnPolicy, jsonLd: faqPageJsonLd(returnPolicyFaq) },
 ]
 
 // HTML 속성/텍스트에 안전하게 넣기 위한 이스케이프

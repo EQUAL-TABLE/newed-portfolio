@@ -53,10 +53,34 @@
     margin: 0;
 }
 
+/* FAQ 목록 */
+.return-faq {
+    margin: 0;
+}
+.return-faq-item {
+    margin-bottom: 1.2rem;
+}
+.return-faq dt {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: -0.3px;
+    color: var(--ink);
+    margin-bottom: 0.3rem;
+}
+.return-faq dd {
+    font-size: 13px;
+    line-height: 1.4;
+    letter-spacing: -0.3px;
+    color: var(--ink);
+    margin: 0;
+}
+
 /* 단일 브레이크포인트 (400px 이하): 텍스트(px)만 축소 */
 @media (max-width: 400px) {
     .return-list li,
-    .return-contact {
+    .return-contact,
+    .return-faq dt,
+    .return-faq dd {
         font-size: 12px;
     }
 }

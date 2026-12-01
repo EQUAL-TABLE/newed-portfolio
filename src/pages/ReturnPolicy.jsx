@@ -2,6 +2,8 @@ import { useEffect } from 'react'
 import '../css/return-policy.css'
 import Seo from '../components/Seo'
 import { seoReturnPolicy } from '../data/seo'
+import { returnPolicyFaq } from '../data/faq'
+import { faqPageJsonLd } from '../data/jsonld'
 import { trackContentView } from '../lib/analytics'
 
 // 반품·환불 정책 페이지
@@ -13,7 +15,7 @@ export default function ReturnPolicy() {
 
   return (
     <main className="content return-policy">
-      <Seo {...seoReturnPolicy} />
+      <Seo {...seoReturnPolicy} jsonLd={faqPageJsonLd(returnPolicyFaq)} />
 
       <h2 className="section-title">환불</h2>
 
@@ -31,6 +33,17 @@ export default function ReturnPolicy() {
         <p>배송·교환·반품 문의 : 070-7954-3783</p>
         <p>(평일 10~18시/토·일·공휴일 제외)</p>
       </div>
+
+      <h2 className="section-title">자주 묻는 질문</h2>
+
+      <dl className="return-faq">
+        {returnPolicyFaq.map(({ question, answer }) => (
+          <div className="return-faq-item" key={question}>
+            <dt>{question}</dt>
+            <dd>{answer}</dd>
+          </div>
+        ))}
+      </dl>
     </main>
   )
 }

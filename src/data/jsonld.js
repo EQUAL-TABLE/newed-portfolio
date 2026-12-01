@@ -44,6 +44,20 @@ export function itemListJsonLd() {
   }
 }
 
+// FAQ 페이지: FAQPage. faqs 는 { question, answer } 배열(src/data/faq.js) — 화면에 동일하게
+// 노출되는 질문/답변만 넣어야 합니다(미노출 콘텐츠를 FAQ 구조화 데이터로만 넣는 것은 스팸 정책 위반).
+export function faqPageJsonLd(faqs) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map(({ question, answer }) => ({
+      '@type': 'Question',
+      name: question,
+      acceptedAnswer: { '@type': 'Answer', text: answer },
+    })),
+  }
+}
+
 // 홈: 사이트(WebSite)
 export function websiteJsonLd() {
   return {
