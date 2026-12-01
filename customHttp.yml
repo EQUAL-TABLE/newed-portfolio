@@ -1,0 +1,7 @@
+customHeaders:
+  # llms.txt 는 확장자가 .txt 라 서버가 charset 없는 Content-Type 을 내려주면
+  # 브라우저가 한글을 잘못된 인코딩으로 추측해 깨져 보입니다. charset=utf-8 을 명시합니다.
+  - pattern: '/llms.txt'
+    headers:
+      - key: 'Content-Type'
+        value: 'text/plain; charset=utf-8'
