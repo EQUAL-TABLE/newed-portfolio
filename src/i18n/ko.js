@@ -14,7 +14,7 @@ export const ko = {
   },
 
   footer: {
-    copyright: '©NEWED.ALL RIGHTSRESERVED',
+    copyright: '©NEWED. ALL RIGHTS RESERVED.',
     brandLink: '브랜드소개',
     bizInfoToggle: '사업자정보',
     instagramLink: '인스타그램',

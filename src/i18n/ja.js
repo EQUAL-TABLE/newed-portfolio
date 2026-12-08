@@ -6,17 +6,17 @@ export const ja = {
   contactEmail: 'newed@equaltable.net',
 
   nav: {
-    home: 'ニュード',
-    brand: 'ブランド',
-    product: '製品',
-    event: 'イベント',
+    home: 'NEWED',
+    brand: 'BRAND',
+    product: 'PRODUCTS',
+    event: 'INSTAGRAM',
   },
 
   footer: {
     copyright: '©NEWED. ALL RIGHTS RESERVED.',
     brandLink: 'ブランド紹介',
     bizInfoToggle: '事業者情報',
-    instagramLink: 'インスタグラム',
+    instagramLink: 'Instagram',
     privacyLink: 'プライバシーポリシー',
     bizInfoLines: [
       '法人名（商号）：株式会社イコールテーブル ｜ 代表者：ムン・ジュンソク',
@@ -35,7 +35,7 @@ export const ja = {
 
   icons: {
     best: 'ベスト',
-    kakaoGift: 'カカオギフト',
+    kakaoGift: 'Qoo10',
     instagram: 'インスタグラム',
   },
 
@@ -43,10 +43,10 @@ export const ja = {
     srH1:
       'NEWED ニュード — 一口で広がる鮮やかな香りと味わい、スペシャルティドリップバッグ、楽しいひとときを二倍に、限界を超えたデカフェコーヒー',
     srP: '楽しいひとときを二倍に、大切な人の今日を少し明るくする一口。ありきたりなギフトではなく、受け取った瞬間に気分が良くなる鮮やかな喜びを。言葉より長く記憶に残る、心を伝える一番美味しい方法。',
-    arrowPrev: '前の画像',
-    arrowNext: '次の画像',
+    arrowPrev: '前へ',
+    arrowNext: '次へ',
     slides: [
-      { id: 'slide-5', headline: 'DAILY <br /> COLLECTION', caption: 'デイリーコレクションで感謝の気持ちを伝えてみませんか' },
+      { id: 'slide-5', headline: 'DAILY <br /> COLLECTION', caption: 'デイリーコレクションで感謝の気持ちを' },
       { id: 'slide-1', headline: '', caption: '' },
       { id: 'slide-2', headline: 'FIRST SIP <br />THAT FEELING', caption: '口の中に広がる鮮やかな喜び' },
       { id: 'slide-3', headline: 'JUST TASTE', caption: '楽しいひとときを二倍に' },
@@ -65,21 +65,21 @@ export const ja = {
 
   productsPage: {
     h1: 'ニュードドリップバッグコーヒー3種セット — ありきたりなギフトではなく、受け取った瞬間に気分が良くなるユニークなギフトを。',
-    p: '誰もが好きな万人受けのディープエディションで喜ばれる誕生日ギフトに & みずみずしいフルーツの香りのブライトエディションで気分転換になる軽やかなギフトに & 限界を超えたデカフェエディションで手頃な価格の引っ越し祝いギフトに',
+    p: '誰もが好きな万人受けのディープエディションで、みんなに喜ばれる誕生日ギフトに。みずみずしいフルーツの香りのブライトエディションで、気分転換になる軽やかな日常使いのギフトに。限界を超えたデカフェエディションで、1万円以下で贈れる気軽な引っ越し祝いギフトに。',
     sectionTitle: '楽しさをチャージする様々な製品',
   },
 
   instagram: {
-    sectionTitle: 'ニュードと共に始まる新しいスタート',
+    sectionTitle: 'ニュードと、新しいはじまりを。',
   },
 
   productDetail: {
     moreTitle: 'もっと見る',
     buyButton: '今すぐ購入',
     backToTopLabel: 'トップへ戻る',
-    buyBubblePrefix: 'カカオトークギフトでのみ',
-    buyBubbleHighlight: 'お買い求めいただけます',
-    buyBubbleSuffix: '',
+    buyBubblePrefix: '購入は',
+    buyBubbleHighlight: 'Qoo10 Japan',
+    buyBubbleSuffix: 'のみ',
     detailImageAltSuffix: '詳細画像',
   },
 

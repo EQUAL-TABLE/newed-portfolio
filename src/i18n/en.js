@@ -7,9 +7,9 @@ export const en = {
 
   nav: {
     home: 'NEWED',
-    brand: 'Brand',
-    product: 'Shop',
-    event: 'Events',
+    brand: 'BRAND',
+    product: 'PRODUCTS',
+    event: 'INSTAGRAM',
   },
 
   footer: {
@@ -34,21 +34,20 @@ export const en = {
   },
 
   icons: {
-    best: 'Best',
+    best: 'BEST',
     kakaoGift: 'Gift via KakaoTalk',
     instagram: 'Instagram',
   },
 
   hero: {
-    srH1:
-      'NEWED — a single sip of vivid aroma and flavor, specialty drip bags, pure pleasure in every cup, twice the joy in every moment, decaf coffee beyond limits',
-    srP: 'Twice the joy in every moment — a sip that can brighten someone`s day a little more. A vivid pleasure that feels good the instant you receive it, not just another predictable gift. The most delicious way to express gratitude that lasts longer than words.',
-    arrowPrev: 'Previous image',
-    arrowNext: 'Next image',
+    srH1: 'NEWED — a single sip of vivid aroma and flavor, specialty drip bags, pure pleasure in every cup, twice the joy in every moment, decaf coffee beyond limits',
+    srP: 'Twice the joy in every moment — a sip that brightens someone\'s day just a little more. Not your average gift, but a vivid pleasure that feels good the moment it\'s received. The most delicious way to share your heart, in a memory that outlasts any words.',
+    arrowPrev: 'Prev',
+    arrowNext: 'Next',
     slides: [
-      { id: 'slide-5', headline: 'DAILY <br /> COLLECTION', caption: 'Share your thanks with the Daily Collection' },
+      { id: 'slide-5', headline: 'DAILY <br /> COLLECTION', caption: 'Share your gratitude with the Daily Collection' },
       { id: 'slide-1', headline: '', caption: '' },
-      { id: 'slide-2', headline: 'FIRST SIP <br />THAT FEELING', caption: 'A vivid pleasure that spreads through every sip' },
+      { id: 'slide-2', headline: 'FIRST SIP <br />THAT FEELING', caption: 'A vivid pleasure that blooms with every sip' },
       { id: 'slide-3', headline: 'JUST TASTE', caption: 'Double the joy of every happy moment' },
       { id: 'slide-4', headline: 'DECAF EDITION', caption: 'Decaf coffee beyond its limits' },
     ],
@@ -64,9 +63,9 @@ export const en = {
   },
 
   productsPage: {
-    h1: 'NEWED Drip Bag Coffee — a unique gift that feels good the moment it`s received, not just another predictable present.',
-    p: 'The crowd-pleasing Deep Edition for a birthday everyone will love, the refreshing Bright Edition for a light housewarming gift, and the limit-breaking Decaf Edition — a thoughtful gift under $15.',
-    sectionTitle: 'A variety of ways to recharge your joy',
+    h1: 'NEWED Drip Bag Coffee — not just another predictable present, but a unique gift that feels good the moment it\'s received.',
+    p: 'The universally loved Deep Edition for a birthday gift everyone can enjoy, the refreshingly fruity Bright Edition for a light everyday pick-me-up, and the limit-breaking Decaf Edition — a thoughtful housewarming gift for around $10.',
+    sectionTitle: 'A variety of products to recharge your joy',
   },
 
   instagram: {
@@ -74,10 +73,10 @@ export const en = {
   },
 
   productDetail: {
-    moreTitle: 'Explore more products',
+    moreTitle: 'Explore More',
     buyButton: 'Buy Now',
-    backToTopLabel: 'Back to top',
-    buyBubblePrefix: 'Only on',
+    backToTopLabel: 'Back to Top',
+    buyBubblePrefix: 'Available exclusively on',
     buyBubbleHighlight: 'KakaoTalk Gift',
     buyBubbleSuffix: '',
     detailImageAltSuffix: 'detail image',
