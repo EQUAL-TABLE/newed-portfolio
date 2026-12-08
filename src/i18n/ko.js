@@ -89,6 +89,8 @@ export const ko = {
   },
 
   // 상품 텍스트(productsCore.js 대체). id 는 products.js 의 이미지 세트와 매칭됩니다.
+  // price 는 로케일별 통화/표기로 바꿀 수 있도록 여기 둡니다(지금은 en/ja 도 KRW 동일 표기 —
+  // 실제 통화 전환은 src/data/purchaseLinks.js 의 판매채널이 정해지면 함께 결정).
   products: {
     deep: {
       badge: '누구나 사랑하는 Sweet & Nutty',
@@ -98,6 +100,7 @@ export const ko = {
       nameHead: '뉴드 드립백',
       nameAccent: '딥 에디션',
       nameTail: ' 커피',
+      price: '14,000원',
       description:
         '누구나 사랑하는 Sweet & Nutty의 풍미를 담아<br />고민 없이 선택할 수 있는 라인업 🍫<br /><br />🍊 검증된 조합의 현대적 재해석, 오랑주쇼콜라<br />🍪 아는 맛이 무서운 , 크리미넛',
       srOnlyDesc:
@@ -109,6 +112,7 @@ export const ko = {
       nameHead: '뉴드 드립백',
       nameAccent: '브라이트 에디션',
       nameTail: ' 커피',
+      price: '14,000원',
       description:
         '싱그러운 과일의 향을 극대화한 Fruity & Rich 라인업 🍋‍🟩<br /><br />🍨 직관적인 청량감, 리치소르베<br />🍑 역사적 서사를 담은 프리미엄 디저트, 피치멜바',
       srOnlyDesc:
@@ -120,6 +124,7 @@ export const ko = {
       nameHead: '뉴드 드립백',
       nameAccent: '디카페인 에디션',
       nameTail: ' 커피',
+      price: '14,000원',
       description:
         '디카페인의 한계를 넘어선 Chocolate & Tea 라인업 🌿<br /><br />🍫 바쁜 하루 끝 가장 부드러운 한 잔, 피스타치오가나슈<br />🍵 산뜻함 그 이상의 특별함, 애프리콧아뜰리에',
       srOnlyDesc:
@@ -131,6 +136,7 @@ export const ko = {
       nameHead: '뉴드 드립백',
       nameAccent: '데일리 컬렉션',
       nameTail: ' 커피',
+      price: '36,000원',
       description:
         '다양한 6가지 맛을 한번에 즐길 수 있는 컬렉션💕<br /><br />주는 순간의 설렘과 받는 순간의 기쁨이 가득한 선물로<br />한 해 동안 전하지 못했던 고마운 마음을 건네보세요 🎁',
       srOnlyDesc:
@@ -217,10 +223,6 @@ export const ko = {
       answer: '070-7954-3783 으로 문의 가능하며, 평일 10~18시 운영합니다(토·일·공휴일 제외).',
     },
   ],
-
-  events: {
-    title: '이벤트',
-  },
 
   notFound: {
     title: '페이지를 찾을 수 없습니다',

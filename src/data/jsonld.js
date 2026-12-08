@@ -81,6 +81,8 @@ export function productJsonLd(product, seoImage, dict) {
     offers: {
       '@type': 'Offer',
       url: localeUrl(dict.locale, `/products/${product.id}`),
+      // TODO: en/ja 가 실제 로케일 통화(USD/JPY)로 바뀌면 product.price 포맷에 맞춰
+      // priceCurrency 도 로케일별로 분기해야 함(지금은 en/ja 도 KRW 동일 표기 — dict.products 참고)
       priceCurrency: 'KRW',
       price: String(product.price).replace(/[^\d]/g, ''),
       availability: 'https://schema.org/InStock',

@@ -91,10 +91,17 @@ body {
 
 /* 404 페이지 */
 .notfound {
-    padding-bottom: 4rem;
+    text-align: center;
+    padding-bottom: 10rem;    /* 홈으로 돌아가기 하단 여백 */
+}
+.notfound-logo {
+    display: block;
+    height: 6rem;
+    width: auto;
+    margin: 10rem auto 5rem;       /* 로고 상하 여백 + 가로 중앙 정렬 */
 }
 .notfound p {
-    margin: 1rem 0 2rem;
+    margin: 1rem 0 3rem;
 }
 .notfound a {
     color: var(--orange);

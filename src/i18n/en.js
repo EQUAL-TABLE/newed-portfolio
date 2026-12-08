@@ -84,48 +84,52 @@ export const en = {
 
   products: {
     deep: {
-      badge: 'Sweet & Nutty that everyone loves',
+      badge: 'Sweet & Nutty, loved by everyone',
       name: 'NEWED Drip Bag Deep Edition',
       nameHead: 'NEWED Drip Bag',
       nameAccent: 'Deep Edition',
       nameTail: ' Coffee',
+      price: '14,000 KRW', // TODO: Amazon 판매채널 확정 시 USD 가격으로 교체
       description:
-        'A lineup you can pick without hesitation, built around a Sweet & Nutty flavor everyone loves 🍫<br /><br />🍊 Orange Chocolat, a modern reinterpretation of a proven pairing<br />🍪 Creamy Nut, a familiar yet addictive flavor',
+        'A lineup you can pick without hesitation,<br /> built around Sweet & Nutty flavors everyone loves 🍫<br /><br />🍊 Orange Chocolat — a modern reinterpretation of a proven pairing<br />🍪 Creamy Nut — a familiar flavor you won\'t be able to resist',
       srOnlyDesc:
-        'Meet a drip bag like no other — Orange Chocolat with orange and chocolate notes loved by everyone, and Creamy Nut with its familiar yet addictive buttery cookie aroma.',
+        'Discover a drip bag unlike any other — Orange Chocolat with beloved orange and chocolate notes, and Creamy Nut with its familiar yet irresistibly addictive buttery cookie aroma.',
     },
     bright: {
-      badge: 'Fruity, with the aroma of fresh fruit',
+      badge: 'Fruity, with the freshness of real fruit',
       name: 'NEWED Drip Bag Bright Edition',
       nameHead: 'NEWED Drip Bag',
       nameAccent: 'Bright Edition',
       nameTail: ' Coffee',
+      price: '14,000 KRW', // TODO: Amazon 판매채널 확정 시 USD 가격으로 교체
       description:
-        'A Fruity & Rich lineup that maximizes the aroma of fresh fruit 🍋‍🟩<br /><br />🍨 Lychee Sorbet, an intuitive sense of refreshment<br />🍑 Peach Melba, a premium dessert with a story behind it',
+        'A Fruity & Rich lineup that brings out the full aroma of fresh fruit 🍋‍🟩<br /><br />🍨 Lychee Sorbet — an instant burst of refreshment<br />🍑 Peach Melba — a premium dessert with a story to tell',
       srOnlyDesc:
-        'Meet a drip bag like no other — Lychee Sorbet with its intuitively refreshing lychee aroma, and Peach Melba with its romantic peach and raspberry notes.',
+        'Discover a drip bag unlike any other — Lychee Sorbet with its crisp, refreshing lychee aroma, and Peach Melba with its romantic notes of peach and raspberry.',
     },
     decaf: {
-      badge: 'A new Decaf beyond its limits',
+      badge: 'Decaf, reimagined beyond its limits',
       name: 'NEWED Drip Bag Decaf Edition',
       nameHead: 'NEWED Drip Bag',
       nameAccent: 'Decaf Edition',
       nameTail: ' Coffee',
+      price: '14,000 KRW', // TODO: Amazon 판매채널 확정 시 USD 가격으로 교체
       description:
-        'A Chocolate & Tea lineup that pushes decaf beyond its limits 🌿<br /><br />🍫 Pistachio Ganache, the smoothest cup at the end of a busy day<br />🍵 Apricot Atelier, a refined twist beyond refreshing',
+        'A Chocolate & Tea lineup that pushes decaf beyond its limits 🌿<br /><br />🍫 Pistachio Ganache — the smoothest cup to end a busy day<br />🍵 Apricot Atelier — something special that goes beyond refreshing',
       srOnlyDesc:
-        'Meet a drip bag like no other — Pistachio Ganache with its smooth pistachio and chocolate aroma, and Apricot Atelier with its crisp apricot and black tea notes.',
+        'Discover a drip bag unlike any other — Pistachio Ganache with its silky pistachio and chocolate aroma, and Apricot Atelier with its crisp apricot and black tea notes.',
     },
     daily: {
-      badge: 'A Collection to enjoy 6 flavors at once',
+      badge: 'A Collection of 6 flavors, all in one',
       name: 'NEWED Drip Bag Daily Collection',
       nameHead: 'NEWED Drip Bag',
       nameAccent: 'Daily Collection',
       nameTail: ' Coffee',
+      price: '36,000 KRW', // TODO: Amazon 판매채널 확정 시 USD 가격으로 교체
       description:
-        'A collection where you can enjoy 6 different flavors at once 💕<br /><br />A gift filled with the excitement of giving and the joy of receiving —<br />share the gratitude you didn`t get to say this year 🎁',
+        'A collection to enjoy 6 different flavors, all in one 💕<br /><br />A gift full of excitement to give and joy to receive —<br />share the gratitude you couldn\'t express this year 🎁',
       srOnlyDesc:
-        'A collection where you can enjoy 6 different flavors at once — a gift filled with the excitement of giving and the joy of receiving, to share the gratitude you didn`t get to say this year.',
+        'A collection to enjoy 6 different flavors all in one — a gift full of excitement to give and joy to receive, to share the gratitude you couldn\'t express this year.',
     },
   },
 
@@ -137,80 +141,58 @@ export const en = {
     sections: [
       {
         headline: 'VIVID PLEASURE',
-        caption: 'A vivid pleasure you can feel',
+        caption: 'Pleasure you can vividly feel',
         desc: [
-          'Marseille, the city where coffee first arrived in France',
-          'We were inspired by the vivid senses first awakened by the coffee houses of Marseille,',
-          'and by the free-spirited intuition of the people of Marseille,',
-          'who simply enjoyed that novelty as it was.',
-          'We reinterpret the romance of that era for today, offering vivid pleasure to our customers.',
+          'Marseille — the city where coffee first arrived in France.',
+          'We found our inspiration in the vivid sensations first awakened by the coffee houses of Marseille,',
+          'and in the free-spirited intuition of its people,',
+          'who embraced that novelty with open arms.',
+          'We reinterpret the romance of that era for today, bringing vivid pleasure to every cup.',
         ],
       },
       {
         headline: 'NO OVERTHINKING, JUST TASTE',
-        caption: 'A taste that makes you say ‘delicious’ the moment you drink it',
+        caption: 'A taste that makes you say "delicious" the moment it hits',
         desc: [
-          "Origin, altitude, tasting notes... you don't need to know any of that",
-          'If one sip makes you go “this is it,” that`s enough',
-          'NEWED trusts that first sense. No complicated words, just a vivid pleasure that spreads through your mouth',
-          'The moment one cup makes you happy, that`s NEWED',
+          "Origin, altitude, tasting notes — you don't need any of that.",
+          'If one sip makes you think "this is it," that\'s enough.',
+          'NEWED trusts that first instinct. No complicated words — just a vivid pleasure that blooms in your mouth.',
+          'The moment one cup makes you happy, that\'s NEWED.',
         ],
       },
       {
         headline: 'FIRST SIP, THAT FEELING',
-        caption: 'Enjoy this moment, led by instinct',
+        caption: 'Follow your instinct, enjoy the moment',
         desc: [
-          "You don't need to overthink it",
-          'The aroma that reaches your nose, the flavor that fills your mouth',
-          'That feeling is enough. NEWED doesn`t doubt your instinct',
-          'Right now, in this moment, enjoy it however you`re drawn to',
+          "You don't need to overthink it.",
+          'The aroma that reaches your nose, the flavor that fills your mouth —',
+          "That feeling is all you need. NEWED never doubts your instinct.",
+          'Right now, in this moment, let yourself be drawn in.',
         ],
       },
     ],
   },
 
   returnPolicy: {
-    refundTitle: 'Refunds',
+    refundTitle: 'Refund Policy',
     rules: [
-      'Exchanges and returns are not accepted for reasons such as personal taste preference, ordering mistakes, or simple change of mind.',
-      'This also applies if the packaging has been opened or damaged, or if the product has been used and its value has decreased.',
-      'This also applies to cases falling under the right-of-withdrawal restrictions set by consumer protection law.',
+      'Exchanges and returns are not accepted for reasons of personal taste preference (aroma or flavor), ordering errors, or change of mind.',
+      'This includes cases where the packaging has been opened or damaged, or where the product has been used and its value has decreased.',
+      'This also applies to cases subject to right-of-withdrawal restrictions under consumer protection law.',
     ],
-    issuePrefix: 'If there is an issue with the product, please contact us within 7 days of receipt at',
-    issueSuffix: 'along with photos verifying the reason for exchange or return.',
-    contactLine1: 'Shipping / exchange / return inquiries: +82-70-7954-3783',
-    contactLine2: '(Weekdays 10:00–18:00, closed on weekends and public holidays)',
-    faqTitle: 'Frequently Asked Questions',
+    issuePrefix: 'If there is an issue with your order, please contact us within 7 days at',
+    issueSuffix: 'with photos clearly showing the reason for exchange or return.',
+    contactLine1: 'Shipping / Exchange / Return inquiries: +82-70-7954-3783',
+    contactLine2: '(Weekdays 10:00–18:00 KST, excluding weekends and public holidays)',
+    faqTitle: 'FAQ',
   },
 
   faq: [
     {
-      question: 'How much is shipping?',
-      answer: 'Shipping is free nationwide within Korea. Jeju and other remote islands are not available for delivery.',
-    },
-    {
-      question: 'How long does delivery take?',
-      answer: 'It takes 1–2 days to ship out, and 1–2 more days for delivery after that.',
-    },
-    {
-      question: 'Can I exchange or return an item due to a simple change of mind?',
-      answer:
-        'Exchanges and returns are not accepted for personal taste preference, ordering mistakes, or simple change of mind. This also applies if the packaging has been opened or damaged, or if the product has been used and its value has decreased.',
-    },
-    {
-      question: 'What should I do if there`s a problem with the product?',
-      answer:
-        'If the product is defective, please contact newed@equaltable.net within 7 days of receipt, along with photos verifying the reason for the exchange or return.',
-    },
-    {
-      question: 'Where can I ask about shipping, exchanges, or returns?',
-      answer: 'You can reach us at +82-70-7954-3783, weekdays 10:00–18:00 (closed on weekends and public holidays).',
+      question: '',
+      answer: '',
     },
   ],
-
-  events: {
-    title: 'Events',
-  },
 
   notFound: {
     title: 'Page not found',
