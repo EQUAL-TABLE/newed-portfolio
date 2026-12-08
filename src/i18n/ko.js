@@ -93,7 +93,11 @@ export const ko = {
     deep: {
       badge: '누구나 사랑하는 Sweet & Nutty',
       name: '뉴드 드립백 딥 에디션',
-      detailName: '뉴드 드립백 딥 에디션 커피',
+      // 상세 페이지 제목 색상 분리용 — nameHead(기본색) + nameAccent(강조색) + nameTail(기본색).
+      // 문자열 위치 추측이 아니라 로케일별로 직접 지정합니다(en/ja 는 띄어쓰기 규칙이 다름).
+      nameHead: '뉴드 드립백',
+      nameAccent: '딥 에디션',
+      nameTail: ' 커피',
       description:
         '누구나 사랑하는 Sweet & Nutty의 풍미를 담아<br />고민 없이 선택할 수 있는 라인업 🍫<br /><br />🍊 검증된 조합의 현대적 재해석, 오랑주쇼콜라<br />🍪 아는 맛이 무서운 , 크리미넛',
       srOnlyDesc:
@@ -102,7 +106,9 @@ export const ko = {
     bright: {
       badge: '싱그러운 과일 향의 Fruity',
       name: '뉴드 드립백 브라이트 에디션',
-      detailName: '뉴드 드립백 브라이트 에디션 커피',
+      nameHead: '뉴드 드립백',
+      nameAccent: '브라이트 에디션',
+      nameTail: ' 커피',
       description:
         '싱그러운 과일의 향을 극대화한 Fruity & Rich 라인업 🍋‍🟩<br /><br />🍨 직관적인 청량감, 리치소르베<br />🍑 역사적 서사를 담은 프리미엄 디저트, 피치멜바',
       srOnlyDesc:
@@ -111,7 +117,9 @@ export const ko = {
     decaf: {
       badge: '한계를 넘어선 새로운 Decaf',
       name: '뉴드 드립백 디카페인 에디션',
-      detailName: '뉴드 드립백 디카페인 에디션 커피',
+      nameHead: '뉴드 드립백',
+      nameAccent: '디카페인 에디션',
+      nameTail: ' 커피',
       description:
         '디카페인의 한계를 넘어선 Chocolate & Tea 라인업 🌿<br /><br />🍫 바쁜 하루 끝 가장 부드러운 한 잔, 피스타치오가나슈<br />🍵 산뜻함 그 이상의 특별함, 애프리콧아뜰리에',
       srOnlyDesc:
@@ -120,7 +128,9 @@ export const ko = {
     daily: {
       badge: '6가지 맛을 한번에 즐기는 Collection',
       name: '뉴드 드립백 데일리 컬렉션',
-      detailName: '뉴드 드립백 데일리 컬렉션 커피',
+      nameHead: '뉴드 드립백',
+      nameAccent: '데일리 컬렉션',
+      nameTail: ' 커피',
       description:
         '다양한 6가지 맛을 한번에 즐길 수 있는 컬렉션💕<br /><br />주는 순간의 설렘과 받는 순간의 기쁨이 가득한 선물로<br />한 해 동안 전하지 못했던 고마운 마음을 건네보세요 🎁',
       srOnlyDesc:

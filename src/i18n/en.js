@@ -86,7 +86,9 @@ export const en = {
     deep: {
       badge: 'Sweet & Nutty that everyone loves',
       name: 'NEWED Drip Bag Deep Edition',
-      detailName: 'NEWED Drip Bag Deep Edition Coffee',
+      nameHead: 'NEWED Drip Bag',
+      nameAccent: 'Deep Edition',
+      nameTail: ' Coffee',
       description:
         'A lineup you can pick without hesitation, built around a Sweet & Nutty flavor everyone loves 🍫<br /><br />🍊 Orange Chocolat, a modern reinterpretation of a proven pairing<br />🍪 Creamy Nut, a familiar yet addictive flavor',
       srOnlyDesc:
@@ -95,7 +97,9 @@ export const en = {
     bright: {
       badge: 'Fruity, with the aroma of fresh fruit',
       name: 'NEWED Drip Bag Bright Edition',
-      detailName: 'NEWED Drip Bag Bright Edition Coffee',
+      nameHead: 'NEWED Drip Bag',
+      nameAccent: 'Bright Edition',
+      nameTail: ' Coffee',
       description:
         'A Fruity & Rich lineup that maximizes the aroma of fresh fruit 🍋‍🟩<br /><br />🍨 Lychee Sorbet, an intuitive sense of refreshment<br />🍑 Peach Melba, a premium dessert with a story behind it',
       srOnlyDesc:
@@ -104,7 +108,9 @@ export const en = {
     decaf: {
       badge: 'A new Decaf beyond its limits',
       name: 'NEWED Drip Bag Decaf Edition',
-      detailName: 'NEWED Drip Bag Decaf Edition Coffee',
+      nameHead: 'NEWED Drip Bag',
+      nameAccent: 'Decaf Edition',
+      nameTail: ' Coffee',
       description:
         'A Chocolate & Tea lineup that pushes decaf beyond its limits 🌿<br /><br />🍫 Pistachio Ganache, the smoothest cup at the end of a busy day<br />🍵 Apricot Atelier, a refined twist beyond refreshing',
       srOnlyDesc:
@@ -113,7 +119,9 @@ export const en = {
     daily: {
       badge: 'A Collection to enjoy 6 flavors at once',
       name: 'NEWED Drip Bag Daily Collection',
-      detailName: 'NEWED Drip Bag Daily Collection Coffee',
+      nameHead: 'NEWED Drip Bag',
+      nameAccent: 'Daily Collection',
+      nameTail: ' Coffee',
       description:
         'A collection where you can enjoy 6 different flavors at once 💕<br /><br />A gift filled with the excitement of giving and the joy of receiving —<br />share the gratitude you didn`t get to say this year 🎁',
       srOnlyDesc:

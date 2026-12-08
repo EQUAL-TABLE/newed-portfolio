@@ -2,8 +2,7 @@
 // 순수 데이터 변환 함수만 두고 React/Astro 전용 코드는 넣지 않습니다.
 
 import { getProductsCore } from './productsCore.js'
-
-const SITE_URL = 'https://www.newed.kr'
+import { localeUrl } from '../lib/seoUrls.js'
 
 // 홈/브랜드: 회사(Organization) — Footer.jsx 의 사업자정보와 동일한 값을 사용합니다.
 // 대표자명(문준석)은 의도적으로 제외 — 개인정보라 구조화 데이터에는 넣지 않습니다.
@@ -13,18 +12,18 @@ export function organizationJsonLd(dict) {
     '@type': 'Organization',
     name: dict.jsonld.orgName,
     legalName: dict.jsonld.legalName,
-    url: SITE_URL,
-    logo: `${SITE_URL}/OGimage.png`,
+    url: localeUrl(dict.locale, '/'),
+    logo: localeUrl(dict.locale, '/OGimage.png'),
     sameAs: ['https://www.instagram.com/newed_official/'],
   }
 }
 
 // 브랜드 소개 페이지: AboutPage. dict.seo.brand(title/description)와 경로를 받아 조립합니다.
-export function aboutPageJsonLd({ path, title, description }) {
+export function aboutPageJsonLd({ path, title, description }, dict) {
   return {
     '@context': 'https://schema.org',
     '@type': 'AboutPage',
-    url: `${SITE_URL}${path}`,
+    url: localeUrl(dict.locale, path),
     name: title,
     description,
   }
@@ -38,7 +37,7 @@ export function itemListJsonLd(dict) {
     itemListElement: getProductsCore(dict).map((p, i) => ({
       '@type': 'ListItem',
       position: i + 1,
-      url: `${SITE_URL}${p.innerTo}`,
+      url: localeUrl(dict.locale, p.innerTo),
       name: p.name,
     })),
   }
@@ -64,7 +63,7 @@ export function websiteJsonLd(dict) {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
     name: dict.jsonld.orgName,
-    url: SITE_URL,
+    url: localeUrl(dict.locale, '/'),
   }
 }
 
@@ -77,11 +76,11 @@ export function productJsonLd(product, seoImage, dict) {
     '@type': 'Product',
     name: product.name,
     description: product.description.replace(/<\/?br\s*\/?>/gi, ' ').trim(),
-    image: seoImage ? `${SITE_URL}${seoImage}` : undefined,
+    image: seoImage ? localeUrl(dict.locale, seoImage) : undefined,
     brand: { '@type': 'Brand', name: dict.jsonld.orgName },
     offers: {
       '@type': 'Offer',
-      url: `${SITE_URL}/products/${product.id}`,
+      url: localeUrl(dict.locale, `/products/${product.id}`),
       priceCurrency: 'KRW',
       price: String(product.price).replace(/[^\d]/g, ''),
       availability: 'https://schema.org/InStock',
@@ -99,7 +98,7 @@ export function productJsonLd(product, seoImage, dict) {
       // 반품: ReturnPolicy.jsx 정책(단순변심 불가, 하자 상품만 7일 이내)을 구조화 데이터로 반영
       hasMerchantReturnPolicy: {
         '@type': 'MerchantReturnPolicy',
-        url: `${SITE_URL}/return-policy`,
+        url: localeUrl(dict.locale, '/return-policy'),
         applicableCountry: 'KR',
         returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
         merchantReturnDays: 7,

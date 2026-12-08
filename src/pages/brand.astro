@@ -3,11 +3,13 @@ import BaseLayout from '../layouts/BaseLayout.astro'
 import Brand from '../views/Brand.jsx'
 import { getDictionary } from '../i18n'
 import { aboutPageJsonLd } from '../data/jsonld'
+import { toLocaleRelativePath } from '../lib/seoUrls'
 
 const locale = 'ko'
 const dict = getDictionary(locale)
-const path = Astro.url.pathname
+// localeUrl() 이 로케일 접두사를 붙이므로, path 는 접두사 없는 로케일 공통 경로여야 합니다.
+const path = toLocaleRelativePath(Astro.url.pathname)
 ---
-<BaseLayout locale={locale} dict={dict} {...dict.seo.brand} jsonLd={aboutPageJsonLd({ path, ...dict.seo.brand })}>
+<BaseLayout locale={locale} dict={dict} {...dict.seo.brand} jsonLd={aboutPageJsonLd({ path, ...dict.seo.brand }, dict)}>
   <Brand client:load dict={dict} />
 </BaseLayout>

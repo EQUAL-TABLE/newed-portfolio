@@ -66,14 +66,6 @@ export default function ProductDetail({ id, dict }) {
   // description 안의 <br> / </br> 를 실제 줄바꿈으로 렌더링
   const lines = product.description.split(/<\/?br\s*\/?>/i)
 
-  // 제품명(detailName): 앞 두 단어(뉴드 드립백)는 기본색, 뒤 에디션명은 제품별 강조색,
-  // 맨 뒤에 붙는 '커피'는 강조색 없이 기본색(블랙)으로 표시
-  const detailName = product.detailName ?? product.name
-  const nameTail = detailName.endsWith('커피') ? '커피' : ''
-  const nameWords = detailName.slice(0, detailName.length - nameTail.length).trim().split(/\s+/)
-  const nameHead = nameWords.slice(0, 2).join(' ')
-  const nameAccent = nameWords.slice(2).join(' ')
-
   // '제품 더 알아보기' — 현재 제품을 제외한 나머지 제품
   const others = products.filter((p) => p.id !== product.id)
 
@@ -85,16 +77,17 @@ export default function ProductDetail({ id, dict }) {
       <div className="pd-info">
         <p className="sr-only">{product.srOnlyDesc}</p>
 
-        {/* 제품명 — 앞 두 단어는 기본색, 뒤 에디션명은 제품별 강조색, 끝의 '커피'는 기본색 */}
+        {/* 제품명 — nameHead(기본색) + nameAccent(제품별 강조색) + nameTail(기본색).
+            로케일별 띄어쓰기/어순이 달라 i18n 데이터에서 직접 세 조각을 받습니다. */}
         <h1 className="pd-name">
-          {nameHead}
-          {nameAccent && (
+          {product.nameHead}
+          {product.nameAccent && (
             <>
               {' '}
-              <span style={{ color: product.accent }}>{nameAccent}</span>
+              <span style={{ color: product.accent }}>{product.nameAccent}</span>
             </>
           )}
-          {nameTail && ` ${nameTail}`}
+          {product.nameTail}
         </h1>
 
         {/* 설명 */}

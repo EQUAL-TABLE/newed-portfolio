@@ -87,7 +87,9 @@ export const ja = {
     deep: {
       badge: '誰もが愛するSweet & Nutty',
       name: 'ニュードドリップバッグ ディープエディション',
-      detailName: 'ニュードドリップバッグ ディープエディションコーヒー',
+      nameHead: 'ニュードドリップバッグ',
+      nameAccent: 'ディープエディション',
+      nameTail: 'コーヒー',
       description:
         '誰もが愛するSweet & Nuttyの風味で<br />迷わず選べるラインナップ 🍫<br /><br />🍊 定番の組み合わせを現代的に再解釈した、オランジュショコラ<br />🍪 知っている味こそ怖い、クリーミーナッツ',
       srOnlyDesc:
@@ -96,7 +98,9 @@ export const ja = {
     bright: {
       badge: 'みずみずしいフルーツの香り、Fruity',
       name: 'ニュードドリップバッグ ブライトエディション',
-      detailName: 'ニュードドリップバッグ ブライトエディションコーヒー',
+      nameHead: 'ニュードドリップバッグ',
+      nameAccent: 'ブライトエディション',
+      nameTail: 'コーヒー',
       description:
         'みずみずしいフルーツの香りを極限まで引き出したFruity & Richラインナップ 🍋‍🟩<br /><br />🍨 直感的な清涼感、ライチソルベ<br />🍑 物語性を込めたプレミアムデザート、ピーチメルバ',
       srOnlyDesc:
@@ -105,7 +109,9 @@ export const ja = {
     decaf: {
       badge: '限界を超えた新しいDecaf',
       name: 'ニュードドリップバッグ デカフェエディション',
-      detailName: 'ニュードドリップバッグ デカフェエディションコーヒー',
+      nameHead: 'ニュードドリップバッグ',
+      nameAccent: 'デカフェエディション',
+      nameTail: 'コーヒー',
       description:
         'デカフェの限界を超えたChocolate & Teaラインナップ 🌿<br /><br />🍫 忙しい一日の終わりに最も優しい一杯、ピスタチオガナッシュ<br />🍵 爽やかさを超えた特別感、アプリコットアトリエ',
       srOnlyDesc:
@@ -114,7 +120,9 @@ export const ja = {
     daily: {
       badge: '6つの味を一度に楽しめるCollection',
       name: 'ニュードドリップバッグ デイリーコレクション',
-      detailName: 'ニュードドリップバッグ デイリーコレクションコーヒー',
+      nameHead: 'ニュードドリップバッグ',
+      nameAccent: 'デイリーコレクション',
+      nameTail: 'コーヒー',
       description:
         '様々な6つの味を一度に楽しめるコレクション💕<br /><br />贈る瞬間のときめきと受け取る瞬間の喜びがいっぱいのギフトで<br />一年間伝えられなかった感謝の気持ちを伝えてみませんか 🎁',
       srOnlyDesc:

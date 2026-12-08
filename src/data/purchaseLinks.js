@@ -14,24 +14,24 @@ export const BRAND_SHOP_LINK = {
 // 제품별 구매 랜딩("바로 구매" 버튼). id 는 productsCore.js 의 id 와 매칭됩니다.
 export const PRODUCT_SHOP_LINKS = {
   deep: {
-    ko: 'https://www.qoo10.jp/shop/NEWED',
-    en: 'https://www.qoo10.jp/shop/NEWED', // TODO: Amazon 랜딩으로 교체 예정
+    ko: 'https://kko.to/CC1C1xYfhF',
+    en: 'https://kko.to/CC1C1xYfhF', // TODO: Amazon 랜딩으로 교체 예정
     ja: 'https://www.qoo10.jp/shop/NEWED', // TODO: Qoo10 Japan 랜딩으로 교체 예정
   },
   bright: {
-    ko: 'https://www.qoo10.jp/shop/NEWED',
-    en: 'https://www.qoo10.jp/shop/NEWED', // TODO: Amazon 랜딩으로 교체 예정
-    ja: 'https://www.qoo10.jp/shop/NEWED', // TODO: Qoo10 Japan 랜딩으로 교체 예정
+    ko: 'https://kko.to/CC1C1xYfhF',
+    en: 'https://kko.to/CC1C1xYfhF',
+    ja: 'https://www.qoo10.jp/shop/NEWED',
   },
   decaf: {
-    ko: 'https://www.qoo10.jp/shop/NEWED',
-    en: 'https://www.qoo10.jp/shop/NEWED', // TODO: Amazon 랜딩으로 교체 예정
-    ja: 'https://www.qoo10.jp/shop/NEWED', // TODO: Qoo10 Japan 랜딩으로 교체 예정
+    ko: 'https://kko.to/CC1C1xYfhF',
+    en: 'https://kko.to/CC1C1xYfhF',
+    ja: 'https://www.qoo10.jp/shop/NEWED',
   },
   daily: {
-    ko: 'https://www.qoo10.jp/shop/NEWED',
-    en: 'https://www.qoo10.jp/shop/NEWED', // TODO: Amazon 랜딩으로 교체 예정
-    ja: 'https://www.qoo10.jp/shop/NEWED', // TODO: Qoo10 Japan 랜딩으로 교체 예정
+    ko: 'https://kko.to/aS8-0ouLNY',
+    en: 'https://kko.to/aS8-0ouLNY',
+    ja: 'https://www.qoo10.jp/shop/NEWED',
   },
 }
 
