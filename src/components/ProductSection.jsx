@@ -1,18 +1,19 @@
-import { products } from '../data/products'
+import { getProducts } from '../data/products'
 import ProductCard from './ProductCard'
 import { trackShopClick } from '../lib/analytics'
-import orangeArrow from '../assets/images/orange-arrow.png'
+import orangeArrow from '../assets/images/orange-arrow.png?url'
 
 // 제품 그리드 마지막 칸 CTA → 카카오 선물하기 브랜드 페이지
 const KAKAO_BRAND_URL = 'https://kko.to/Z9DxAN9Lik'
 
-export default function ProductSection() {
+export default function ProductSection({ dict }) {
+  const products = getProducts(dict)
   return (
     <section id="products">
-      <h2 className="section-title">즐거움을 충전하는 다양한 제품</h2>
+      <h2 className="section-title">{dict.productsPage.sectionTitle}</h2>
       <div className="products">
         {products.map((product, index) => (
-          <ProductCard key={product.id} product={product} index={index} />
+          <ProductCard key={product.id} product={product} index={index} locale={dict.locale} />
         ))}
 
         {/* 마지막 칸: 카카오 브랜드 페이지로 이동(구매의도 전환) */}

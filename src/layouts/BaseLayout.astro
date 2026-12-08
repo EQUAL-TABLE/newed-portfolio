@@ -1,0 +1,119 @@
+---
+import Header from '../components/Header.jsx'
+import Footer from '../components/Footer.jsx'
+import { getDictionary } from '../i18n'
+import { DOMAIN_BY_LOCALE, localeUrl, toLocaleRelativePath } from '../lib/seoUrls'
+import '../css/global.css'
+
+const OG_LOCALE = { ko: 'ko_KR', en: 'en_US', ja: 'ja_JP' }
+
+const {
+  locale = 'ko',
+  dict = getDictionary(locale),
+  title = dict.brandName,
+  description = '',
+  path = Astro.url.pathname,
+  image,
+  noindex = false,
+  jsonLd,
+} = Astro.props
+
+// path 는 현재 로케일의 접두사가 포함된 실제 경로(예: /en/products/deep) — hreflang 조립을 위해
+// 접두사를 뗀 "로케일 공통 경로"(예: /products/deep)로 한 번 더 정규화합니다.
+const localeRelativePath = toLocaleRelativePath(path)
+const altUrl = (l) => localeUrl(l, localeRelativePath)
+
+const url = altUrl(locale)
+const imageUrl = image ? `${DOMAIN_BY_LOCALE[locale]}${image}` : `${DOMAIN_BY_LOCALE[locale]}/OGimage.png`
+const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : []
+---
+
+<!doctype html>
+<html lang={locale}>
+
+<head>
+  <!-- Google Tag Manager -->
+  <script is:inline>(function (w, d, s, l, i) {
+      w[l] = w[l] || []; w[l].push({
+        'gtm.start':
+          new Date().getTime(), event: 'gtm.js'
+      }); var f = d.getElementsByTagName(s)[0],
+        j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+          'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+    })(window, document, 'script', 'dataLayer', 'GTM-553DQ9ML');</script>
+  <!-- End Google Tag Manager -->
+
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light only" />
+
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={url} />
+  <link rel="alternate" hreflang="ko" href={altUrl('ko')} />
+  <link rel="alternate" hreflang="en" href={altUrl('en')} />
+  <link rel="alternate" hreflang="ja" href={altUrl('ja')} />
+  <link rel="alternate" hreflang="x-default" href={altUrl('ko')} />
+  {noindex && <meta name="robots" content="noindex" />}
+
+  {locale === 'ko' && (
+    <meta name="google-site-verification" content="gnWaGmC-uMQYziaTg2RpCt1M0VDUYBNT0ADwSUSaJcg" />
+  )}
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content={dict.brandName} />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={url} />
+  <meta property="og:image" content={imageUrl} />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content={OG_LOCALE[locale]} />
+
+  <meta property="kakao:image" content={imageUrl} />
+
+  {locale === 'ko' && (
+    <>
+      <meta name="naver-site-verification" content="f9ce10fc72a54323e02ad636a26897273e3c6b2d" />
+      <meta name="naver-site-verification" content="375d4d1f488154b7cf2e022de5d207005af4aaa4" />
+      <meta name="keywords" content="뉴드 드립백 선물, 뉴드 드립백 추천, 뉴드 드립백커피 선물, 뉴드 드립백커피 추천, 뉴드 커피 선물, 뉴드 커피 추천, 뉴드 드립커피 선물, 뉴드 드립커피 추천, 가향 드립백 선물, 가향 드립백 추천, 가향 드립백커피 선물, 가향 드립백커피 추천, 가향 커피 선물, 가향 커피 추천, 가향 드립커피 선물, 가향 드립커피 추천, 플레이버 드립백 선물, 플레이버 드립백 추천, 플레이버 드립백커피 선물, 플레이버 드립백커피 추천, 플레이버 커피 선물, 플레이버 커피 추천, 플레이버 드립커피 선물, 플레이버 드립커피 추천, 홈카페/스페셜티 (16개), 홈카페 드립백 선물, 홈카페 드립백 추천, 홈카페 드립백커피 선물, 홈카페 드립백커피 추천, 홈카페 커피 선물, 홈카페 커피 추천, 홈카페 드립커피 선물, 홈카페 드립커피 추천, 스페셜티 드립백 선물, 스페셜티 드립백 추천, 스페셜티 드립백커피 선물, 스페셜티 드립백커피 추천, 스페셜티 커피 선물, 스페셜티 커피 추천, 스페셜티 드립커피 선물, 스페셜티 드립커피 추천, 맛/향 (32개), 초콜릿 드립백 선물, 초콜릿 드립백 추천, 초콜릿 커피 선물, 초콜릿 커피 추천, 복숭아 드립백 선물, 복숭아 드립백 추천, 복숭아 커피 선물, 복숭아 커피 추천, 오렌지 드립백 선물, 오렌지 드립백 추천, 오렌지 커피 선물, 오렌지 커피 추천, 피스타치오 드립백 선물, 피스타치오 드립백 추천, 피스타치오 커피 선물, 피스타치오 커피 추천, 케이크 드립백 선물, 케이크 드립백 추천, 케이크 커피 선물, 케이크 커피 추천, 달콤한 드립백 선물, 달콤한 드립백 추천, 달콤한 커피 선물, 달콤한 커피 추천, 디저트 드립백 선물, 디저트 드립백 추천, 디저트 커피 선물, 디저트 커피 추천, 과일향 드립백 선물, 과일향 드립백 추천, 과일향 커피 선물, 과일향 커피 추천, 선물 목적 (24개), 생일 커피 선물, 생일 드립백 선물, 여자친구 커피 선물, 여자친구 드립백 선물, 집들이 커피 선물, 집들이 드립백 선물, 신혼부부 커피 선물, 신혼부부 드립백 선물, 명절 커피 선물, 명절 드립백 선물, 연말 커피 선물, 연말 드립백 선물, 센스있는 커피 선물, 센스있는 드립백 선물, 1만원대 커피 선물, 1만원대 드립백 선물, 2만원대 커피 선물, 2만원대 드립백 선물, 향긋한 커피 추천, 향긋한 드립백 추천, 고소한 커피 추천, 고소한 드립백 추천, 산미있는 커피 추천, 산미있는 드립백 추천" />
+    </>
+  )}
+
+  {jsonLdList.map((data) => (
+    <script type="application/ld+json" set:html={JSON.stringify(data)} />
+  ))}
+</head>
+
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-553DQ9ML" height="0" width="0"
+      style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+  <div class="page">
+    <Header client:load pathname={Astro.url.pathname} dict={dict} />
+    <slot />
+    <Footer client:load dict={dict} />
+  </div>
+
+  <!-- Naver 전환추적/프리미엄로그분석 (공통설정 + PV 이벤트) -->
+  <script type="text/javascript" src="//wcs.naver.net/wcslog.js"></script>
+  <script is:inline define:vars={{ naverDomain: locale === 'ko' ? 'newed.kr' : 'newed.net' }}>
+    if (!wcs_add) var wcs_add = {};
+    wcs_add["wa"] = "s_1125a081216";
+    if (window.wcs) {
+      wcs.inflow(naverDomain);
+      wcs_do();
+    }
+  </script>
+
+  <script>
+    import { initGA, trackPageView } from '../lib/analytics'
+    initGA()
+    trackPageView(window.location.pathname + window.location.search)
+  </script>
+</body>
+
+</html>

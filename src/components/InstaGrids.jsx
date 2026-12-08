@@ -5,10 +5,10 @@ import { trackInstagramClick } from '../lib/analytics'
 // src/data/instagramFeed.json + public/instagram/post-N.webp 로 갱신합니다.
 const posts = (feed.posts || []).slice(0, 6)
 
-export default function InstaGrids() {
+export default function InstaGrids({ dict }) {
   return (
     <section id="instagram">
-      <h2 className="section-title">뉴드와 함께하는 새로운 시작</h2>
+      <h2 className="section-title">{dict.instagram.sectionTitle}</h2>
       <div className="grid">
         {posts.map((post, i) => (
           <a

@@ -1,0 +1,35 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro'
+import ProductDetail from '../../../views/ProductDetail.jsx'
+import { getProducts } from '../../../data/products'
+import { getDictionary } from '../../../i18n'
+import { productJsonLd } from '../../../data/jsonld'
+
+const locale = 'ja'
+const dict = getDictionary(locale)
+const products = getProducts(dict)
+
+export function getStaticPaths() {
+  const dict = getDictionary('ja')
+  return getProducts(dict).map((p) => ({ params: { id: p.id } }))
+}
+
+const { id } = Astro.params
+const product = products.find((p) => p.id === id)
+
+const seo = dict.seo.products[id] ?? {
+  title: `${product.name} — ${product.badge} | ${dict.brandName}`,
+  description: product.description.replace(/<\/?br\s*\/?>/gi, ' ').trim(),
+}
+---
+<BaseLayout
+  locale={locale}
+  dict={dict}
+  title={seo.title}
+  description={seo.description}
+  image={seo.image}
+  jsonLd={productJsonLd(product, seo.image, dict)}
+  noindex
+>
+  <ProductDetail client:load id={id} dict={dict} />
+</BaseLayout>

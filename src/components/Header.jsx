@@ -1,15 +1,6 @@
-import { Link, NavLink } from 'react-router-dom'
-import txtLogoColor from '../assets/images/txtLogo_color.png'
+import txtLogoColor from '../assets/images/txtLogo_color.png?url'
 import { trackMenuClick, trackShopClick, trackInstagramClick } from '../lib/analytics'
-
-// 네비게이션 메뉴 정의
-// - external: true → 외부 링크(href, 새 탭)  /  아니면 내부 라우트(to)
-// - kind: 외부 링크 추적 분류 — 'shop'(카카오 전환) / 'instagram'(문의 전환)
-const menu = [
-  { label: '브랜드', to: '/brand', menuName: 'brand' },
-  { label: '제품', to: '/products', menuName: 'product' }, // 제품 목록 페이지(내부)
-  { label: '이벤트', href: 'https://www.instagram.com/p/DgbZ8tAplrJ/', external: true, kind: 'instagram' }, // 인스타그램
-]
+import { localizedPath } from '../lib/seoUrls'
 
 // 외부 메뉴 클릭 추적: shop → 구매의도 전환 / instagram → 문의 전환
 function trackExternalMenu(item) {
@@ -17,18 +8,33 @@ function trackExternalMenu(item) {
   else if (item.kind === 'instagram') trackInstagramClick('header', item.href)
 }
 
-export default function Header() {
+// Astro MPA에는 클라이언트 라우터가 없으므로, 현재 경로는 SSR 시점에 서버에서 넘겨받은
+// pathname 하나로 판단합니다(react-router의 NavLink가 하던 .active 클래스 부여를 대체).
+export default function Header({ pathname = '/', dict }) {
+  const home = localizedPath(dict.locale, '/')
+  // 네비게이션 메뉴 정의 — label 은 dict.nav 에서, 구조(경로/추적분류)는 여기서 관리.
+  const menu = [
+    { label: dict.nav.brand, to: localizedPath(dict.locale, '/brand'), menuName: 'brand' },
+    { label: dict.nav.product, to: localizedPath(dict.locale, '/products'), menuName: 'product' }, // 제품 목록 페이지(내부)
+    { label: dict.nav.event, href: 'https://www.instagram.com/p/DgbZ8tAplrJ/', external: true, kind: 'instagram' }, // 인스타그램
+  ]
+
   return (
     <header>
       <div className="topbar">
         {/* 로고 클릭 시 홈으로 이동 */}
-        <Link to="/" onClick={() => trackMenuClick('logo', 'header')}>
-          <img className="topbar-logo" src={txtLogoColor} alt="뉴드" />
-        </Link>
+        <a href={home} onClick={() => trackMenuClick('logo', 'header')}>
+          <img className="topbar-logo" src={txtLogoColor} alt={dict.brandNameShort} />
+        </a>
       </div>
       <nav className="nav">
-        {/* 로고: 홈으로 이동. end → 정확히 "/" 일 때만 active */}
-        <NavLink to="/" end onClick={() => trackMenuClick('home', 'header')}>뉴드</NavLink>
+        <a
+          className={pathname === home ? 'active' : ''}
+          href={home}
+          onClick={() => trackMenuClick('home', 'header')}
+        >
+          {dict.nav.home}
+        </a>
         {menu.map((item) =>
           item.external ? (
             <a
@@ -41,13 +47,14 @@ export default function Header() {
               {item.label}
             </a>
           ) : (
-            <NavLink
+            <a
               key={item.label}
-              to={item.to}
+              className={pathname.startsWith(item.to) ? 'active' : ''}
+              href={item.to}
               onClick={() => trackMenuClick(item.menuName, 'header')}
             >
               {item.label}
-            </NavLink>
+            </a>
           )
         )}
       </nav>

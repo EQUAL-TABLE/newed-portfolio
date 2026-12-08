@@ -1,16 +1,13 @@
 import { useEffect, useRef, useState } from 'react'
-import { useParams, Link } from 'react-router-dom'
-import { products } from '../data/products'
-import Seo from '../components/Seo'
-import { seoProducts } from '../data/seo'
-import { productJsonLd } from '../data/jsonld'
+import { getProducts } from '../data/products'
 import { trackShopClick, trackContentView, trackProductClick } from '../lib/analytics'
+import { localizedPath } from '../lib/seoUrls'
 import '../css/productDetail.css'
 
-// 제품 상세 페이지. URL 의 :id 로 상품을 특정합니다.
+// 제품 상세 페이지. id 로 상품을 특정합니다(Astro getStaticPaths 가 유효한 id만 생성).
 // 구성: 메인이미지 → 제품명 → 설명 → 가격 → 상세이미지
-export default function ProductDetail() {
-  const { id } = useParams()
+export default function ProductDetail({ id, dict }) {
+  const products = getProducts(dict)
   const product = products.find((p) => p.id === id)
   const buybarRef = useRef(null)
   const detailRef = useRef(null)
@@ -66,27 +63,6 @@ export default function ProductDetail() {
     }
   }, [product])
 
-  if (!product) {
-    return (
-      <main className="content notfound">
-        <Seo
-          path={`/products/${id}`}
-          title="상품을 찾을 수 없습니다 — 뉴드 NEWED"
-          description="요청하신 상품을 찾을 수 없습니다."
-          noindex
-        />
-        <h2 className="section-title">상품을 찾을 수 없습니다.</h2>
-        <Link to="/">홈으로 돌아가기</Link>
-      </main>
-    )
-  }
-
-  // 경로별 SEO 문구: seo.js 에 정의돼 있으면 사용, 없으면 상품 데이터로 자동 생성
-  const seo = seoProducts[product.id] ?? {
-    title: `${product.name} — ${product.badge} | 뉴드 NEWED`,
-    description: product.description.replace(/<\/?br\s*\/?>/gi, ' ').trim(),
-  }
-
   // description 안의 <br> / </br> 를 실제 줄바꿈으로 렌더링
   const lines = product.description.split(/<\/?br\s*\/?>/i)
 
@@ -103,14 +79,6 @@ export default function ProductDetail() {
 
   return (
     <main className="pd">
-      <Seo
-        path={`/products/${product.id}`}
-        title={seo.title}
-        description={seo.description}
-        image={seo.image}
-        jsonLd={productJsonLd(product, seo.image)}
-      />
-
       {/* 메인 이미지 */}
       <img className="pd-main" src={product.productImg} alt={product.name} />
 
@@ -148,33 +116,33 @@ export default function ProductDetail() {
         ref={detailRef}
         className="pd-detail"
         src={product.descripImg1}
-        alt={`${product.name} 상세 이미지`}
+        alt={`${product.name} ${dict.productDetail.detailImageAltSuffix}`}
       />
       <img
         className="pd-detail"
         src={product.descripImg2}
-        alt={`${product.name} 상세 이미지`}
+        alt={`${product.name} ${dict.productDetail.detailImageAltSuffix}`}
       />
       <img
         className="pd-detail"
         src={product.descripImg3}
-        alt={`${product.name} 상세 이미지`}
+        alt={`${product.name} ${dict.productDetail.detailImageAltSuffix}`}
       />
 
       {/* 제품 더 알아보기 — 현재 제품 외 나머지 제품(패키지 이미지 + 제품명) */}
       <section className="pd-more">
-        <h2 className="pd-more-title">제품 더 알아보기</h2>
+        <h2 className="pd-more-title">{dict.productDetail.moreTitle}</h2>
         <div className="pd-more-list">
           {others.map((p, i) => (
-            <Link
+            <a
               key={p.id}
               className="pd-more-item"
-              to={p.innerTo}
+              href={localizedPath(dict.locale, p.innerTo)}
               onClick={() => trackProductClick(p.name, p.id, i)}
             >
               <img className="pd-more-img" src={p.package} alt={p.name} />
               <span className="pd-more-name">{p.name}</span>
-            </Link>
+            </a>
           ))}
         </div>
       </section>
@@ -184,7 +152,7 @@ export default function ProductDetail() {
         type="button"
         className={`pd-top ${showTop ? 'is-visible' : ''}`}
         onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-        aria-label="맨 위로"
+        aria-label={dict.productDetail.backToTopLabel}
       >
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
           <path
@@ -201,7 +169,7 @@ export default function ProductDetail() {
       <div className="pd-buybar" ref={buybarRef}>
         {/* 버튼 위에 떠 있는 말풍선 — "오직 카카오" + 카카오선물 아이콘 + "선물하기에서만" */}
         <span className="pd-buy-bubble" aria-hidden="true">
-          오직 <b className="pd-buy-bubble-hl">카카오톡 선물하기</b>
+          {dict.productDetail.buyBubblePrefix} <b className="pd-buy-bubble-hl">{dict.productDetail.buyBubbleHighlight}</b>
           <svg className="pd-buy-bubble-icon" viewBox="0 0 500 500" role="img" aria-hidden="true">
             <path
               fill="currentColor"
@@ -211,7 +179,7 @@ export default function ProductDetail() {
               fill="currentColor"
               d="M309.73,126.47c11.62-11.97.65-29.95-9.18-34.57-27.75-13.04-39.78,19.51-51.93,17.86-13.93-1.89-28.13-35.3-54.72-14.99-12.33,9.41-8.85,29.06,2.45,40.36l53.26,53.26,60.11-61.92Z"
             />
-          </svg>에서만
+          </svg>{dict.productDetail.buyBubbleSuffix}
         </span>
         <a
           className="pd-buy"
@@ -220,7 +188,7 @@ export default function ProductDetail() {
           rel="noopener noreferrer"
           onClick={() => trackShopClick(`buybutton_${product.id}`, product.to, product.id)}
         >
-          바로 구매
+          {dict.productDetail.buyButton}
         </a>
       </div>
     </main>

@@ -1,0 +1,12 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro'
+import Products from '../../../views/Products.jsx'
+import { getDictionary } from '../../../i18n'
+import { itemListJsonLd } from '../../../data/jsonld'
+
+const locale = 'ja'
+const dict = getDictionary(locale)
+---
+<BaseLayout locale={locale} dict={dict} {...dict.seo.productsPage} jsonLd={itemListJsonLd(dict)} noindex>
+  <Products client:load dict={dict} />
+</BaseLayout>

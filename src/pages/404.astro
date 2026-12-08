@@ -1,0 +1,17 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro'
+import NotFound from '../views/NotFound.jsx'
+import { getDictionary } from '../i18n'
+
+const locale = 'ko'
+const dict = getDictionary(locale)
+---
+<BaseLayout
+  locale={locale}
+  dict={dict}
+  title={`${dict.notFound.title} — ${dict.brandName}`}
+  description={dict.notFound.description}
+  noindex
+>
+  <NotFound client:load dict={dict} />
+</BaseLayout>

@@ -1,14 +1,14 @@
 import { useEffect, useRef, useState } from 'react'
-import banner1 from '../assets/images/banner-1-615-210.png'
-import banner2 from '../assets/images/banner-2-615-210.png'
-import banner3 from '../assets/images/banner-3-615-210.png'
-import banner4 from '../assets/images/banner-4-615-210.png'
+import banner1 from '../assets/images/banner-1-615-210.png?url'
+import banner2 from '../assets/images/banner-2-615-210.png?url'
+import banner3 from '../assets/images/banner-3-615-210.png?url'
+import banner4 from '../assets/images/banner-4-615-210.png?url'
 
 // 프로모션 배너 캐러셀 — 화살표 없이 드래그/스와이프로 넘기고, 하단 점으로 현재 위치 표시.
 const banners = [banner4, banner1, banner2, banner3]
 
 // id: 섹션 추적(useSectionTracking)용 앵커
-export default function Banner({ id }) {
+export default function Banner({ id, dict }) {
   const [index, setIndex] = useState(0)     // 현재 배너 인덱스 (0 ~ len-1)
   const [dragPx, setDragPx] = useState(0)    // 드래그 중 이동량(px)
   const [dragging, setDragging] = useState(false)
@@ -62,7 +62,7 @@ export default function Banner({ id }) {
         >
           {banners.map((img, i) => (
             <div className="banner-slide" key={i}>
-              <img src={img} alt={`프로모션 배너 ${i + 1}`} draggable="false" />
+              <img src={img} alt={`${dict.banner.slideAltPrefix} ${i + 1}`} draggable="false" />
             </div>
           ))}
         </div>
@@ -76,7 +76,7 @@ export default function Banner({ id }) {
             key={i}
             className={`banner-dot ${i === index ? 'active' : ''}`}
             onClick={() => setIndex(i)}
-            aria-label={`${i + 1}번 배너로 이동`}
+            aria-label={`${i + 1}${dict.banner.dotAriaLabelSuffix}`}
           />
         ))}
       </div>

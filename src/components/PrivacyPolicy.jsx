@@ -14,7 +14,9 @@ import { useEffect } from 'react'
 // 방침 시행일 (사이트 운영/배포 시점에 맞춰 수정)
 const EFFECTIVE_DATE = '2026년 8월 18일'
 
-export default function PrivacyPolicy({ isOpen, onClose }) {
+// 본문(법률 조항)은 아직 한국어 고정입니다 — 실제 en/ja 법률 검수 번역이 준비되면(M3)
+// 로케일별 본문을 별도로 작성합니다. title/closeLabel 등 UI 문구만 dict 를 사용합니다.
+export default function PrivacyPolicy({ isOpen, onClose, dict }) {
   // 모달이 열려 있는 동안 배경 스크롤을 잠그고, ESC 키로 닫을 수 있게 처리
   useEffect(() => {
     if (!isOpen) return
@@ -41,14 +43,14 @@ export default function PrivacyPolicy({ isOpen, onClose }) {
       onClick={onClose}
       role="dialog"
       aria-modal="true"
-      aria-label="개인정보 처리방침"
+      aria-label={dict.privacyPolicy.modalAriaLabel}
     >
       {/* 본문 카드. 내부 클릭이 배경 닫힘으로 전파되지 않도록 차단. */}
       <div className="modal" onClick={(e) => e.stopPropagation()}>
         {/* 헤더: 제목 + 닫기 (스크롤 시 고정) */}
         <div className="modal-header">
-          <h2 className="modal-title">개인정보 처리방침</h2>
-          <button type="button" className="modal-close" onClick={onClose} aria-label="닫기">
+          <h2 className="modal-title">{dict.privacyPolicy.title}</h2>
+          <button type="button" className="modal-close" onClick={onClose} aria-label={dict.privacyPolicy.closeLabel}>
             ×
           </button>
         </div>

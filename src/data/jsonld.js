@@ -1,25 +1,25 @@
-// JSON-LD(구조화 데이터) 객체 생성 — Seo.jsx(런타임)와 scripts/prerender-seo.mjs(정적 빌드) 양쪽에서 공유합니다.
-// 순수 데이터 변환 함수만 두고 React/Node 전용 코드는 넣지 않아야 두 곳에서 동일하게 import 됩니다.
+// JSON-LD(구조화 데이터) 객체 생성 — BaseLayout.astro 가 각 페이지 프런트매터에서 호출합니다.
+// 순수 데이터 변환 함수만 두고 React/Astro 전용 코드는 넣지 않습니다.
 
-import { productsCore } from './productsCore.js'
+import { getProductsCore } from './productsCore.js'
 
 const SITE_URL = 'https://www.newed.kr'
 
 // 홈/브랜드: 회사(Organization) — Footer.jsx 의 사업자정보와 동일한 값을 사용합니다.
 // 대표자명(문준석)은 의도적으로 제외 — 개인정보라 구조화 데이터에는 넣지 않습니다.
-export function organizationJsonLd() {
+export function organizationJsonLd(dict) {
   return {
     '@context': 'https://schema.org',
     '@type': 'Organization',
-    name: '뉴드 NEWED',
-    legalName: '주식회사 이퀄테이블',
+    name: dict.jsonld.orgName,
+    legalName: dict.jsonld.legalName,
     url: SITE_URL,
     logo: `${SITE_URL}/OGimage.png`,
     sameAs: ['https://www.instagram.com/newed_official/'],
   }
 }
 
-// 브랜드 소개 페이지: AboutPage. seo.js 의 seoBrand(path/title/description)를 그대로 받아 조립합니다.
+// 브랜드 소개 페이지: AboutPage. dict.seo.brand(title/description)와 경로를 받아 조립합니다.
 export function aboutPageJsonLd({ path, title, description }) {
   return {
     '@context': 'https://schema.org',
@@ -30,12 +30,12 @@ export function aboutPageJsonLd({ path, title, description }) {
   }
 }
 
-// 상품 목록 페이지: ItemList. productsCore 순서 그대로 위치(position)를 매깁니다.
-export function itemListJsonLd() {
+// 상품 목록 페이지: ItemList. dict.products 순서 그대로 위치(position)를 매깁니다.
+export function itemListJsonLd(dict) {
   return {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    itemListElement: productsCore.map((p, i) => ({
+    itemListElement: getProductsCore(dict).map((p, i) => ({
       '@type': 'ListItem',
       position: i + 1,
       url: `${SITE_URL}${p.innerTo}`,
@@ -44,7 +44,7 @@ export function itemListJsonLd() {
   }
 }
 
-// FAQ 페이지: FAQPage. faqs 는 { question, answer } 배열(src/data/faq.js) — 화면에 동일하게
+// FAQ 페이지: FAQPage. faqs 는 { question, answer } 배열(dict.faq) — 화면에 동일하게
 // 노출되는 질문/답변만 넣어야 합니다(미노출 콘텐츠를 FAQ 구조화 데이터로만 넣는 것은 스팸 정책 위반).
 export function faqPageJsonLd(faqs) {
   return {
@@ -59,26 +59,26 @@ export function faqPageJsonLd(faqs) {
 }
 
 // 홈: 사이트(WebSite)
-export function websiteJsonLd() {
+export function websiteJsonLd(dict) {
   return {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
-    name: '뉴드 NEWED',
+    name: dict.jsonld.orgName,
     url: SITE_URL,
   }
 }
 
-// 상품 상세: Product. seoImage 는 seo.js 의 seoProducts[id].image(상대경로, 선택).
+// 상품 상세: Product. seoImage 는 dict.seo.products[id].image(상대경로, 선택).
 // 재고: 수량 관리를 하지 않으므로 항상 InStock 고정. 리뷰/평점 필드는 newed.kr 자체 수집 데이터가
 // 없어 넣지 않음(근거 없는 aggregateRating은 검색엔진 스팸 정책 위험).
-export function productJsonLd(product, seoImage) {
+export function productJsonLd(product, seoImage, dict) {
   return {
     '@context': 'https://schema.org',
     '@type': 'Product',
     name: product.name,
     description: product.description.replace(/<\/?br\s*\/?>/gi, ' ').trim(),
     image: seoImage ? `${SITE_URL}${seoImage}` : undefined,
-    brand: { '@type': 'Brand', name: '뉴드 NEWED' },
+    brand: { '@type': 'Brand', name: dict.jsonld.orgName },
     offers: {
       '@type': 'Offer',
       url: `${SITE_URL}/products/${product.id}`,

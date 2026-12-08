@@ -6,21 +6,23 @@
  *   - Meta : dataLayer로 conversion_shop/instagram/content 를 push → GTM이 기존 CE 트리거로 소비.
  *   - Naver: naverConversion.ts(wcs.trans)로 전송.
  *
- * 측정 ID(VITE_GA_ID)가 없으면 GA4 호출은 조용히 무시(로컬 개발). dataLayer/Naver 는
- * GTM/wcslog 스니펫이 index.html 에서 항상 로드되므로 GA와 무관하게 동작합니다.
+ * 측정 ID(PUBLIC_GA_ID)가 없으면 GA4 호출은 조용히 무시(로컬 개발). dataLayer/Naver 는
+ * GTM/wcslog 스니펫이 BaseLayout.astro 에서 항상 로드되므로 GA와 무관하게 동작합니다.
  */
 
 import { trackNaverConversion } from './naverConversion'
 
-// Amplify 콘솔 → 환경변수 VITE_GA_ID (예: G-LM5JB1XLHP)
-const GA_MEASUREMENT_ID = import.meta.env.VITE_GA_ID
+// Amplify 콘솔 → 환경변수 PUBLIC_GA_ID (예: G-LM5JB1XLHP). Astro는 PUBLIC_ 접두사만
+// 클라이언트 번들에 노출합니다(기존 Vite의 VITE_ 접두사 대체).
+const GA_MEASUREMENT_ID = import.meta.env.PUBLIC_GA_ID
 const isEnabled = Boolean(GA_MEASUREMENT_ID)
 
 let initialized = false
 
 /**
- * gtag.js 를 동적 삽입하고 GA4 를 초기화합니다. main.jsx 에서 1회 호출.
- * ⚠️ send_page_view:false — SPA 라우트 변경마다 trackPageView()로 직접 보내므로,
+ * gtag.js 를 동적 삽입하고 GA4 를 초기화합니다. BaseLayout.astro 의 인라인 스크립트가
+ * 페이지 로드마다 호출합니다(initialized 플래그로 중복 삽입만 방지).
+ * ⚠️ send_page_view:false — 페이지 로드마다 trackPageView()로 직접 보내므로,
  * 최초 자동 page_view 를 끄고 중복을 방지합니다.
  */
 export function initGA(): void {
@@ -72,7 +74,7 @@ function canonicalPath(path: string): string {
 }
 
 /**
- * SPA 라우트별 페이지뷰. react-router 이동 시 App 에서 호출.
+ * 페이지별 페이지뷰. BaseLayout.astro 의 인라인 스크립트가 로드마다 1회 호출.
  * page_location/page_title 을 명시해 "어느 페이지에서 이벤트가 났나" 분석을 정확히 유지.
  * ⚠️ GA4 의 "페이지 경로" 차원은 page_location 을 파싱해 만들어지므로, page_location 도
  *    정규화한 경로로 재구성해 trailing slash 로 인한 페이지 분리를 방지합니다.

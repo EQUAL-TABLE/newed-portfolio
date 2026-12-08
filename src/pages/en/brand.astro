@@ -1,0 +1,13 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro'
+import Brand from '../../views/Brand.jsx'
+import { getDictionary } from '../../i18n'
+import { aboutPageJsonLd } from '../../data/jsonld'
+
+const locale = 'en'
+const dict = getDictionary(locale)
+const path = Astro.url.pathname
+---
+<BaseLayout locale={locale} dict={dict} {...dict.seo.brand} jsonLd={aboutPageJsonLd({ path, ...dict.seo.brand })} noindex>
+  <Brand client:load dict={dict} />
+</BaseLayout>

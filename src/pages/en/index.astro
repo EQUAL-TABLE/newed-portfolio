@@ -1,0 +1,12 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro'
+import Home from '../../views/Home.jsx'
+import { getDictionary } from '../../i18n'
+import { organizationJsonLd, websiteJsonLd } from '../../data/jsonld'
+
+const locale = 'en'
+const dict = getDictionary(locale)
+---
+<BaseLayout locale={locale} dict={dict} {...dict.seo.home} jsonLd={[organizationJsonLd(dict), websiteJsonLd(dict)]} noindex>
+  <Home client:load dict={dict} />
+</BaseLayout>
