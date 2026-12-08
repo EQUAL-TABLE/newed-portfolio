@@ -115,6 +115,7 @@ header {
     z-index: 100;
 }
 .topbar {
+    position: relative;        /* lang-switcher 좌측 고정 배치 기준 */
     height: 60px;              /* 60px */
     background: var(--orange);
     display: flex;
@@ -150,6 +151,53 @@ header {
 /* hover 시 주황색 피드백 — 외부 링크(제품)처럼 active 가 없는 메뉴에도 상호작용 표시 */
 .nav a:hover {
     color: var(--orange);
+}
+
+/* 언어 스위처 — topbar 최좌측 지구본 아이콘, 클릭 시 세로형 드롭다운. 자동 리다이렉트 없음. */
+.lang-switcher {
+    position: absolute;
+    left: 1.25rem;             /* 20px */
+    top: 50%;
+    transform: translateY(-50%);
+}
+.lang-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: var(--cream);
+    cursor: pointer;
+}
+.lang-dropdown {
+    position: absolute;
+    top: calc(100% + 0.5rem);
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    min-width: 7rem;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+    z-index: 10;
+}
+.lang-dropdown a {
+    padding: 0.625rem 1rem;
+    color: var(--ink);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+.lang-dropdown a.active {
+    color: var(--orange);
+}
+.lang-dropdown a:hover {
+    background: #f7f7f7;
 }
 
 /* ---------- 공통 레이아웃: Footer ---------- */

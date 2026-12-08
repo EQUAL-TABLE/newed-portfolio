@@ -16,9 +16,11 @@ export function localeUrl(locale, localeRelativePath) {
   return `${DOMAIN_BY_LOCALE[locale]}${PREFIX_BY_LOCALE[locale]}${localeRelativePath}`
 }
 
-/** 로케일 접두사가 포함된 실제 경로(예: /en/products/deep)를 로케일 공통 경로로 정규화합니다. */
+/** 로케일 접두사가 포함된 실제 경로(예: /en/products/deep/)를 로케일 공통 경로로 정규화합니다.
+ *  trailing slash 도 함께 제거합니다(사이트 전체가 trailing slash 없는 URL 을 쓰는 관례와 통일). */
 export function toLocaleRelativePath(path) {
-  return path.replace(/^\/(en|ja)(?=\/|$)/, '') || '/'
+  const withoutLocale = path.replace(/^\/(en|ja)(?=\/|$)/, '') || '/'
+  return withoutLocale.length > 1 ? withoutLocale.replace(/\/+$/, '') : withoutLocale
 }
 
 /** 내부 링크(예: /products/deep)에 현재 로케일 접두사를 붙입니다. 외부 URL에는 사용하지 않습니다. */
