@@ -21,7 +21,7 @@ export const en = {
     bizInfoLines: [
       'Company: EQUALTABLE Inc. | CEO: Junseok Moon',
       'Address: B1209, 40-36 Sinnaeyeok-ro 1-gil, Jungnang-gu, Seoul, Republic of Korea',
-      'Phone: +82-70-7954-3783 | Business Registration No.: 564-87-02196',
+      'Phone: +82-70-7954-3783 | Business Registration No.: 564-87-02196 (kr)',
     ],
     contactPrefix: 'For partnership inquiries, please contact us at',
     contactSuffix: '.',
@@ -204,46 +204,46 @@ export const en = {
     home: {
       title: 'NEWED | Vividly Delicious Specialty Drip Bag Coffee for Every Joyful Moment',
       description:
-        'NEWED — vividly delicious coffee for every joyful moment. A brand-new coffee that refreshes you instantly, in a single sip.',
+        'NEWED — vividly delicious coffee for every joyful moment. A one-of-a-kind coffee that refreshes you instantly, in a single sip.',
       image: '/OGimage.png',
     },
     brand: {
       title: 'NEWED | About the Brand | Vividly Delicious Specialty Drip Bag Coffee',
       description:
-        'Marseille, the city where coffee first arrived in France. NEWED was inspired by the vivid senses first awakened by the coffee houses of Marseille and the free-spirited intuition of the people who enjoyed that novelty as it was. We reinterpret the romance of that era for today, offering vivid pleasure.',
+        'Marseille — the city where coffee first arrived in France. NEWED was inspired by the vivid senses first awakened by its coffee houses, and by the free-spirited intuition of the people who embraced that novelty with open arms. We reinterpret the romance of that era for today, bringing vivid pleasure to every cup.',
     },
     productsPage: {
       title: 'NEWED | Our Products | Vividly Delicious Specialty Drip Bag Coffee Editions',
       description:
-        'Intuitive flavors and aromas everyone will love — the sweet, nutty Deep Edition, the refreshing Bright Edition, and the Decaf Edition for when you want to skip the caffeine.',
+        'Intuitive flavors and aromas everyone will love — the sweet & nutty Deep Edition, the refreshingly fruity Bright Edition, and the Decaf Edition for caffeine-free moments.',
     },
     returnPolicy: {
-      title: 'NEWED | Returns & Refunds Policy',
-      description: 'NEWED returns, refunds and exchange information. Shipping / exchange / return inquiries: +82-70-7954-3783.',
+      title: 'NEWED | Returns & Refund Policy',
+      description: 'NEWED returns, refunds, and exchange information. Inquiries: +82-70-7954-3783.',
     },
     products: {
       deep: {
         title: 'NEWED | Deep Edition | The Sweet & Nutty Drip Bag Coffee Everyone Loves',
         description:
-          'A coffee bean lineup you can pick without hesitation, built around a Sweet & Nutty flavor everyone loves — 🍊 Orange Chocolat, a modern reinterpretation of a proven pairing, 🍪 Creamy Nut, a familiar yet addictive flavor',
+          'A lineup you can pick without hesitation, built around Sweet & Nutty flavors everyone loves — 🍊 Orange Chocolat, a modern reinterpretation of a proven pairing, 🍪 Creamy Nut, a familiar flavor you won\'t be able to resist',
         image: '/og-deep.png',
       },
       bright: {
-        title: 'NEWED | Bright Edition | Fruity & Rich Drip Bag Coffee with Maximized Fresh Fruit Aroma',
+        title: 'NEWED | Bright Edition | Fruity & Rich Drip Bag Coffee with the Full Aroma of Fresh Fruit',
         description:
-          'A coffee bean lineup that maximizes the aroma of fresh fruit — 🍨 Lychee Sorbet, an intuitive sense of refreshment, 🍑 Peach Melba, a premium dessert with a story behind it',
+          'A lineup that brings out the full aroma of fresh fruit — 🍨 Lychee Sorbet, an instant burst of refreshment, 🍑 Peach Melba, a premium dessert with a story to tell',
         image: '/og-bright.png',
       },
       decaf: {
         title: 'NEWED | Decaf Edition | Chocolate & Tea Drip Bag Coffee that Pushes Decaf Beyond Its Limits',
         description:
-          'A coffee bean lineup that pushes decaf beyond its limits — 🍫 Pistachio Ganache, the smoothest cup at the end of a busy day, 🍵 Apricot Atelier, a refined twist beyond refreshing',
+          'A lineup that pushes decaf beyond its limits — 🍫 Pistachio Ganache, the silkiest cup to end a busy day, 🍵 Apricot Atelier, something special that goes beyond refreshing',
         image: '/og-decaf.png',
       },
       daily: {
         title: 'NEWED | Daily Collection | Drip Bag Coffee to Enjoy 6 Flavors at Once',
         description:
-          'A collection where you can enjoy 6 different flavors at once — a gift filled with the excitement of giving and the joy of receiving, to share the gratitude you didn`t get to say this year',
+          'A collection of 6 flavors, all in one — a gift full of excitement to give and joy to receive, to share the gratitude you couldn\'t express this year',
         image: '/og-daily.png',
       },
     },
