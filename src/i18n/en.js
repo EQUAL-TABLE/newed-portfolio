@@ -20,7 +20,7 @@ export const en = {
     privacyLink: 'Privacy Policy',
     bizInfoLines: [
       'Company: EQUALTABLE Inc. | CEO: Junseok Moon',
-      'Address: B1209, 40-36 Sinnaeyeok-ro 1-gil, Jungnang-gu, Seoul, Republic of Korea',
+      'Address: B1209, 40-36 Sinnaeyeok-ro 3-gil, Jungnang-gu, Seoul, Republic of Korea',
       'Phone: +82-70-7954-3783 | Business Registration No.: 564-87-02196 (kr)',
     ],
     contactPrefix: 'For partnership inquiries, please contact us at',
