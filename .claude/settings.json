@@ -37,7 +37,14 @@
       "Bash(npx eslint *)",
       "Bash(npx astro *)",
       "Bash(timeout 100 npx astro build)",
-      "Bash(grep -o \"within 7 days at.\\\\{0,80\\\\}\" dist/en/return-policy/index.html)"
+      "Bash(grep -o \"within 7 days at.\\\\{0,80\\\\}\" dist/en/return-policy/index.html)",
+      "Bash(PUBLIC_GA_ID=G-TESTCHECK123 npm run build)",
+      "Bash(curl -s -o /dev/null -D - \"https://www.newed.kr/brand/\")",
+      "Bash(curl -s -o /dev/null -D - \"https://feat-astro-migration.d3vhkvx5t3ugdn.amplifyapp.com/en/products/deep/\")",
+      "Bash(curl -s -o /dev/null -D - \"https://feat-astro-migration.d3vhkvx5t3ugdn.amplifyapp.com/\")",
+      "Bash(curl -s -o /dev/null -D - \"https://feat-astro-migration.d3vhkvx5t3ugdn.amplifyapp.com/en/products/deep\")",
+      "Bash(curl -sL -o /dev/null -w \"%{http_code} %{url_effective}\\\\n\" \"https://feat-astro-migration.d3vhkvx5t3ugdn.amplifyapp.com/\")",
+      "Bash(curl -sL -o /dev/null -w \"%{http_code} %{url_effective}\\\\n\" \"https://feat-astro-migration.d3vhkvx5t3ugdn.amplifyapp.com/en/products/deep/\")"
     ],
     "additionalDirectories": [
       "C:\\Users\\tkong\\Downloads"
