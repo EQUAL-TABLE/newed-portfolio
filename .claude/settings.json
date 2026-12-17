@@ -32,7 +32,15 @@
       "Bash(curl -s -A \"Yeti\" \"https://www.newed.kr/products/deep\")",
       "WebFetch(domain:support.google.com)",
       "Bash(pkill -f \"vite\")",
-      "Bash(curl -s \"https://www.newed.kr/products/$\\(node -e \"const {productsCore}=require\\('./src/data/productsCore.js'\\); console.log\\(productsCore[0].id\\)\" || echo ''\\)\" -A \"Mozilla/5.0\")"
+      "Bash(curl -s \"https://www.newed.kr/products/$\\(node -e \"const {productsCore}=require\\('./src/data/productsCore.js'\\); console.log\\(productsCore[0].id\\)\" || echo ''\\)\" -A \"Mozilla/5.0\")",
+      "WebFetch(domain:policies.google.com)",
+      "Bash(npx eslint *)",
+      "Bash(npx astro *)",
+      "Bash(timeout 100 npx astro build)",
+      "Bash(grep -o \"within 7 days at.\\\\{0,80\\\\}\" dist/en/return-policy/index.html)"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\tkong\\Downloads"
     ]
   }
 }
