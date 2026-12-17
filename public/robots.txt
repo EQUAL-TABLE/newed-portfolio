@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.newed.kr/sitemap.xml
+Sitemap: https://www.newed.kr/sitemap-ko.xml
+Sitemap: https://www.newed.net/sitemap-en-ja.xml
