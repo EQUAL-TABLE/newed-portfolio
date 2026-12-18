@@ -298,6 +298,12 @@
     margin-top: 4rem;          /* 64px */
 }
 
+/* 일본어 페이지: Pretendard 로 강제한 요소들을 Noto Sans JP 로 전환 */
+html[lang="ja"] .product .badge,
+html[lang="ja"] .product .price {
+    font-family: 'Noto Sans JP', sans-serif;
+}
+
 /* ================================================================
    단일 브레이크포인트 (400px 이하): 홈의 텍스트(px)만 축소.
    .hero-en / .hero-ko 는 rem 이라 이미 화면 비율에 따라 자동 축소되므로 제외.

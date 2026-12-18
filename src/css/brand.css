@@ -31,6 +31,10 @@
     font-weight: 800;
     letter-spacing: -2px;
 }
+/* ja 페이지에서도 영문 타이틀이므로 원래 영문 폰트(Mohave) 유지 */
+html[lang="ja"] .brand-en {
+    font-family: 'Mohave', sans-serif;
+}
 .brand-ko {
     font-size: 18px;              /* 한글 부제 */
     font-weight: 700;

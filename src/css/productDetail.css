@@ -192,6 +192,13 @@ body:has(.pd) .footer {
     pointer-events: auto;
 }
 
+/* 일본어 페이지: Pretendard 로 강제한 요소들을 Noto Sans JP 로 전환 */
+html[lang="ja"] .pd-desc,
+html[lang="ja"] .pd-price,
+html[lang="ja"] .pd-buy-bubble {
+    font-family: 'Noto Sans JP', sans-serif;
+}
+
 /* 단일 브레이크포인트 (400px 이하): 텍스트(px)만 축소 */
 @media (max-width: 400px) {
     .pd-name { font-size: 20px; }

@@ -3,7 +3,7 @@ import txtLogoColor from '../assets/images/txtLogo_color.png?url'
 import { trackMenuClick, trackShopClick, trackInstagramClick } from '../lib/analytics'
 import { localeUrl, localizedPath, toLocaleRelativePath, LOCALES } from '../lib/seoUrls'
 
-const LANG_LABEL = { ko: '한국어', en: 'English', ja: '日本語' }
+const LANG_LABEL = { ko: '한국어', en: 'ENGLISH', ja: '日本語' }
 
 // 외부 메뉴 클릭 추적: shop → 구매의도 전환 / instagram → 문의 전환
 function trackExternalMenu(item) {

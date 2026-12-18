@@ -1,5 +1,5 @@
 /* 웹폰트: 영문 Mohave / 한글 Pretendard (@import 는 파일 최상단에 위치해야 함) */
-@import url('https://fonts.googleapis.com/css2?family=Mohave:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Mohave:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;600;700&display=swap');
 @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.css');
 
 /*
@@ -42,6 +42,21 @@ body {
     color: var(--ink);
     display: flex;
     justify-content: center;
+}
+
+/* 일본어 페이지(html[lang="ja"]): Pretendard 는 가나/일본어 한자를 지원하지 않으므로
+   Noto Sans JP 로 전환. */
+html[lang="ja"] body {
+    font-family: 'Noto Sans JP', sans-serif;
+}
+/* 단, nav 메뉴(NEWED/BRAND/PRODUCTS/INSTAGRAM)는 ja 사전에서도 영문 고정 표기이므로
+   원래 영문 폰트(Mohave)를 유지 */
+html[lang="ja"] .nav a {
+    font-family: 'Mohave', sans-serif;
+}
+
+html[lang="ja"] .hero-en{
+    font-family: 'Mohave', sans-serif;
 }
 
 .page {
@@ -187,7 +202,6 @@ header {
     flex-direction: column;
     min-width: 7rem;
     background: #ffffff;
-    border-radius: 8px;
     box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
     overflow: hidden;
     z-index: 10;
@@ -196,7 +210,7 @@ header {
     padding: 0.625rem 1rem;
     color: var(--ink);
     text-decoration: none;
-    font-size: 14px;
+    font-size: 0.875rem;                 
     font-weight: 600;
     white-space: nowrap;
 }
