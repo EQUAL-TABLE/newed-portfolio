@@ -5,3 +5,11 @@ customHeaders:
     headers:
       - key: 'Content-Type'
         value: 'text/plain; charset=utf-8'
+  - pattern: '/en/llms.txt'
+    headers:
+      - key: 'Content-Type'
+        value: 'text/plain; charset=utf-8'
+  - pattern: '/ja/llms.txt'
+    headers:
+      - key: 'Content-Type'
+        value: 'text/plain; charset=utf-8'

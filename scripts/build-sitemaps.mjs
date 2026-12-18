@@ -23,12 +23,13 @@ const productPaths = getProductsCore(ko).map((p) => p.innerTo)
 const allPaths = [...staticPaths, ...productPaths]
 
 const esc = (s) => String(s).replace(/&/g, '&amp;')
+const lastmod = new Date().toISOString().slice(0, 10)
 
 function urlEntry(loc, alternates) {
   const altLinks = alternates
     .map(({ hreflang, href }) => `    <xhtml:link rel="alternate" hreflang="${hreflang}" href="${esc(href)}" />`)
     .join('\n')
-  return `  <url>\n    <loc>${esc(loc)}</loc>\n${altLinks}\n  </url>`
+  return `  <url>\n    <loc>${esc(loc)}</loc>\n    <lastmod>${lastmod}</lastmod>\n${altLinks}\n  </url>`
 }
 
 function buildSitemap(urlEntries) {
@@ -38,7 +39,7 @@ function buildSitemap(urlEntries) {
 // ko 전용 사이트맵 — 단일 로케일만 서빙되는 도메인이라 hreflang alternate 불필요.
 const koEntries = allPaths.map((path) => {
   const loc = localeUrl('ko', path)
-  return `  <url>\n    <loc>${esc(loc)}</loc>\n  </url>`
+  return `  <url>\n    <loc>${esc(loc)}</loc>\n    <lastmod>${lastmod}</lastmod>\n  </url>`
 })
 await writeFile(join(DIST, 'sitemap-ko.xml'), buildSitemap(koEntries), 'utf8')
 

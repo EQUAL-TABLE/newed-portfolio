@@ -225,19 +225,19 @@ export const en = {
       deep: {
         title: 'NEWED | Deep Edition | The Sweet & Nutty Drip Bag Coffee Everyone Loves',
         description:
-          'A coffee lineup you can pick without hesitation, built around the Sweet & Nutty flavors everyone loves — 🍊 Orange Chocolat, a modern reinterpretation of a proven pairing, and 🍪 Creamy Nut, a familiar flavor you won\'t be able to resist.',
+          'Two drip bag coffees with a sweet, nutty flavor — Orange Chocolat and Creamy Nut. An easy, affordable coffee gift, the NEWED Deep Edition.',
         image: '/og-deep.png',
       },
       bright: {
         title: 'NEWED | Bright Edition | Fruity & Rich Drip Bag Coffee with the Full Aroma of Fresh Fruit',
         description:
-          'A coffee lineup that brings out the full aroma of fresh fruit — 🍨 Lychee Sorbet, an instant burst of refreshment, and 🍑 Peach Melba, a premium dessert with a story to tell.',
+          'Two drip bag coffees with a fresh, fruity flavor — Lychee Sorbet and Peach Melba. A light, affordable coffee gift, the NEWED Bright Edition.',
         image: '/og-bright.png',
       },
       decaf: {
         title: 'NEWED | Decaf Edition | Chocolate & Tea Drip Bag Coffee, Decaf Without Compromise',
         description:
-          'A Chocolate & Tea coffee lineup that redefines decaf — 🍫 Pistachio Ganache, the smoothest cup to end a busy day, and 🍵 Apricot Atelier, something special that goes beyond refreshing.',
+          'Two decaf drip bag coffees with a chocolate, tea flavor — Pistachio Ganache and Apricot Atelier. An affordable coffee gift, the NEWED Decaf Edition.',
         image: '/og-decaf.png',
       },
       daily: {
