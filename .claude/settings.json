@@ -94,7 +94,19 @@
       "Bash(curl -s --compressed \"https://www.newed.net/en\")",
       "Bash(curl -s -o /dev/null -w \"status: %{http_code}\\\\n\" \"https://www.newed.kr/sitemap.xml\")",
       "Bash(curl -s -o /dev/null -w \"status: %{http_code}\\\\n\" \"https://www.newed.kr/sitemap-ko.xml\")",
-      "Bash(curl -s \"https://www.newed.kr/sitemap-ko.xml\")"
+      "Bash(curl -s \"https://www.newed.kr/sitemap-ko.xml\")",
+      "Bash(curl -sI \"https://www.newed.net/sitemap-en-ja.xml\")",
+      "Bash(curl -sI \"https://www.newed.kr/sitemap-ko.xml\")",
+      "Bash(curl -sI \"https://www.newed.kr/llms.txt\")",
+      "Bash(curl -s \"https://www.newed.net/sitemap-en-ja.xml\" -o /tmp/sm.xml)",
+      "Bash(curl -s \"https://www.newed.net/sitemap-en-ja.xml\")",
+      "Bash(xmllint --noout \"/tmp/sm.xml\")",
+      "Bash(rm -f sm_check.xml)",
+      "Bash(curl -s \"https://www.newed.net/en/llms.txt\")",
+      "Bash(curl -s \"https://www.newed.net/ja/llms.txt\")",
+      "Bash(curl -s \"https://www.newed.net/en/\")",
+      "Bash(curl -s -o net_en.html -w \"status:%{http_code} size:%{size_download}\\\\n\" \"https://www.newed.net/en/\")",
+      "Bash(curl -sL -o net_en.html -w \"status:%{http_code} url:%{url_effective}\\\\n\" \"https://www.newed.net/en/\")"
     ],
     "additionalDirectories": [
       "C:\\Users\\tkong\\Downloads"

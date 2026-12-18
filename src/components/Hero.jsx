@@ -134,7 +134,7 @@ export default function Hero({ dict }) {
               <img
                 className="hero-img"
                 src={slide.img}
-                alt={slide.headline}
+                alt={slide.headline.replace(/<br\s*\/?>/gi, ' ').trim()}
                 draggable="false"
               />
             </div>
