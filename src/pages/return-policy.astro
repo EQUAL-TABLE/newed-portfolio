@@ -1,0 +1,12 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro'
+import ReturnPolicy from '../views/ReturnPolicy.jsx'
+import { getDictionary } from '../i18n'
+import { faqPageJsonLd } from '../data/jsonld'
+
+const locale = 'ko'
+const dict = getDictionary(locale)
+---
+<BaseLayout locale={locale} dict={dict} {...dict.seo.returnPolicy} jsonLd={faqPageJsonLd(dict.faq)}>
+  <ReturnPolicy client:load dict={dict} />
+</BaseLayout>

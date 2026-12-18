@@ -1,5 +1,4 @@
 import { useState } from 'react'
-import { Link } from 'react-router-dom'
 import PrivacyPolicy from './PrivacyPolicy'
 import {
   trackMenuClick,
@@ -7,21 +6,20 @@ import {
   trackInstagramClick,
   trackModalOpen,
 } from '../lib/analytics'
+import { localizedPath } from '../lib/seoUrls'
 
-export default function Footer() {
+export default function Footer({ dict }) {
   const [bizOpen, setBizOpen] = useState(false)      // 사업자정보 아코디언
   const [privacyOpen, setPrivacyOpen] = useState(false) // 개인정보처리방침 모달
+  const [bizLine1, bizLine2, bizLine3] = dict.footer.bizInfoLines
 
   return (
     <footer className="footer" id="footer">
-      <p className="footer-copy">©NEWED.ALL RIGHTSRESERVED</p>
+      <p className="footer-copy">{dict.footer.copyright}</p>
 
       <nav className="footer-menu">
         {/* 브랜드소개 → 브랜드 페이지 이동 */}
-        <Link to="/brand" onClick={() => trackMenuClick('brand', 'footer')}>브랜드소개</Link>
-        {/* <span className="footer-divider">｜</span> */}
-        {/* 반품·환불 정책 → 정책 페이지 이동 */}
-        {/* <Link to="/return-policy" onClick={() => trackMenuClick('return_policy', 'footer')}>반품·환불</Link> */}
+        <a href={localizedPath(dict.locale, '/brand')} onClick={() => trackMenuClick('brand', 'footer')}>{dict.footer.brandLink}</a>
         <span className="footer-divider">｜</span>
         {/* 사업자정보 → 아코디언 토글 */}
         <button
@@ -34,7 +32,7 @@ export default function Footer() {
           }}
           aria-expanded={bizOpen}
         >
-          사업자정보
+          {dict.footer.bizInfoToggle}
         </button>
         <span className="footer-divider">｜</span>
         {/* 인스타그램 → 외부 링크(새 탭) = 문의 전환 */}
@@ -46,7 +44,7 @@ export default function Footer() {
             trackInstagramClick('footer', 'https://www.instagram.com/newed_official/')
           }
         >
-          인스타그램
+          {dict.footer.instagramLink}
         </a>
         <span className="footer-divider">｜</span>
         {/* 개인정보처리방침 → 모달 */}
@@ -58,26 +56,26 @@ export default function Footer() {
             setPrivacyOpen(true)
           }}
         >
-          개인정보처리방침
+          {dict.footer.privacyLink}
         </button>
       </nav>
 
       {/* 사업자정보 아코디언 영역 */}
       <div className={`footer-biz ${bizOpen ? 'open' : ''}`}>
         <div className="footer-biz-inner">
-          <p>법인명(상호) : 주식회사 이퀄테이블 ｜ 대표자 : 문준석</p>
-          <p>주소 : 서울특별시 중랑구 신내역로 1길 40-36 B1209호 (신내동)</p>
-          <p>전화 : 070-7954-3783 ｜ 사업자등록번호 : 564-87-02196</p>
+          <p>{bizLine1}</p>
+          <p>{bizLine2}</p>
+          <p>{bizLine3}</p>
         </div>
       </div>
 
       <p className="footer-contact">
-        기타 협업 관련 문의는{' '}
-        <a href="mailto:newed@equaltable.net">newed@equaltable.net</a>{' '}
-         로 문의바랍니다.
+        {dict.footer.contactPrefix}{' '}
+        <a href={`mailto:${dict.contactEmail}`}>{dict.contactEmail}</a>{' '}
+        {dict.footer.contactSuffix}
       </p>
 
-      <PrivacyPolicy isOpen={privacyOpen} onClose={() => setPrivacyOpen(false)} />
+      <PrivacyPolicy isOpen={privacyOpen} onClose={() => setPrivacyOpen(false)} dict={dict} />
     </footer>
   )
 }

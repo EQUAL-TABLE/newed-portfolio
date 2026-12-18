@@ -1,5 +1,6 @@
-import { icons } from '../data/icons'
+import { getIcons } from '../data/icons'
 import { trackShopClick, trackInstagramClick, trackIconClick } from '../lib/analytics'
+import { localizedPath } from '../lib/seoUrls'
 
 // 아이콘 kind 별 추적: shop(카카오 전환) / instagram(문의 전환) / best(내부)
 function trackIcon(icon) {
@@ -8,7 +9,8 @@ function trackIcon(icon) {
   else trackIconClick(icon.kind || icon.description)
 }
 
-export default function IconList() {
+export default function IconList({ dict }) {
+  const icons = getIcons(dict)
   return (
     <div className="icons" id="icons">
       {icons.map((icon) => (
@@ -18,7 +20,8 @@ export default function IconList() {
           className="icon-item"
           onClick={() => {
             trackIcon(icon)
-            window.open(icon.to, '_blank')
+            const to = icon.kind === 'best' ? localizedPath(dict.locale, icon.to) : icon.to
+            window.open(to, '_blank')
           }}
         >
           <div className="icon-circle">

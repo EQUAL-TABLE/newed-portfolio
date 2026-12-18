@@ -1,14 +1,15 @@
 import { useEffect, useRef, useState } from 'react'
 import { flushSync } from 'react-dom'
-import { useNavigate } from 'react-router-dom'
-import { heroSlides } from '../data/heroSlides'
+import { getHeroSlides } from '../data/heroSlides'
 import { trackHeroSlide, trackHeroClick, trackShopClick } from '../lib/analytics'
+import { localizedPath } from '../lib/seoUrls'
 
-const len = heroSlides.length
-// 무한 루프용: 앞뒤에 클론을 붙임 → [마지막, s0, s1, s2, 첫번째]
-const slides = [heroSlides[len - 1], ...heroSlides, heroSlides[0]]
+export default function Hero({ dict }) {
+  const heroSlides = getHeroSlides(dict)
+  const len = heroSlides.length
+  // 무한 루프용: 앞뒤에 클론을 붙임 → [마지막, s0, s1, s2, 첫번째]
+  const slides = [heroSlides[len - 1], ...heroSlides, heroSlides[0]]
 
-export default function Hero() {
   const [pos, setPos] = useState(1)          // 확장 배열 기준 위치 (1 = 실제 첫 슬라이드)
   const [dragPx, setDragPx] = useState(0)    // 드래그 중 이동량(px)
   const [dragging, setDragging] = useState(false)
@@ -17,11 +18,10 @@ export default function Hero() {
   const startX = useRef(0)
   const viewportRef = useRef(null)
   const posRef = useRef(pos)                  // visibility 핸들러에서 최신 pos 참조용
-  const navigate = useNavigate()
 
   const logical = (pos - 1 + len) % len       // 오버레이 텍스트용 실제 인덱스
 
-  // 슬라이드의 to 로 이동. 외부 URL 은 새 탭, 내부 라우트는 SPA 이동.
+  // 슬라이드의 to 로 이동. 외부 URL 은 새 탭, 내부 라우트는 풀 페이지 이동(MPA).
   // 추적: 외부(카카오)는 구매의도 전환, 내부는 hero_click 행동 이벤트.
   const goTo = (to, index) => {
     if (!to) return
@@ -30,7 +30,7 @@ export default function Hero() {
       window.open(to, '_blank', 'noopener')
     } else {
       trackHeroClick(to, index)
-      navigate(to)
+      window.location.assign(localizedPath(dict.locale, to))
     }
   }
 
@@ -111,13 +111,8 @@ export default function Hero() {
 
   return (
     <div className="hero" id="hero">
-      <h1 className="sr-only">뉴드 NEWED — 한 모금에 선명한 향과 맛, 스페셜티 드립백, 입 안에 퍼지는 선명한 즐거움, 즐거운 순간을 두 배로 더 즐겁게, 한계를 넘어선 디카페인 커피</h1>
-      <p className="sr-only">
-        즐거운 순간을 두 배로 더 즐겁게,
-        사랑하는 사람의 오늘이 조금 더 즐거울 수 있는 한 모금,
-        뻔한 선물 말고 받는 순간 기분 좋아지는 선명한 즐거움,
-        말보다 오래 기억될 수 있도록 마음을 전하는 가장 맛있는 방법
-      </p>
+      <h1 className="sr-only">{dict.hero.srH1}</h1>
+      <p className="sr-only">{dict.hero.srP}</p>
       <div
         className="hero-viewport"
         ref={viewportRef}
@@ -139,7 +134,7 @@ export default function Hero() {
               <img
                 className="hero-img"
                 src={slide.img}
-                alt={slide.en}
+                alt={slide.headline}
                 draggable="false"
               />
             </div>
@@ -152,14 +147,14 @@ export default function Hero() {
           {heroSlides[logical].id !== 'slide-1' && <div className="hero-shade-bottom" />}
           <div className="hero-text">
             <p className="hero-en">
-              {heroSlides[logical].en.split(/<br\s*\/?>/i).map((part, i, arr) => (
+              {heroSlides[logical].headline.split(/<br\s*\/?>/i).map((part, i, arr) => (
                 <span key={i}>
                   {part}
                   {i < arr.length - 1 && <br />}
                 </span>
               ))}
             </p>
-            <p className="hero-ko">{heroSlides[logical].ko}</p>
+            <p className="hero-ko">{heroSlides[logical].caption}</p>
           </div>
         </div>
       </div>
@@ -169,7 +164,7 @@ export default function Hero() {
         type="button"
         className="hero-arrow hero-arrow-left"
         onClick={goPrev}
-        aria-label="이전 이미지"
+        aria-label={dict.hero.arrowPrev}
       >
         ‹
       </button>
@@ -177,7 +172,7 @@ export default function Hero() {
         type="button"
         className="hero-arrow hero-arrow-right"
         onClick={goNext}
-        aria-label="다음 이미지"
+        aria-label={dict.hero.arrowNext}
       >
         ›
       </button>
