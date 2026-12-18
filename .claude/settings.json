@@ -44,7 +44,17 @@
       "Bash(curl -s -o /dev/null -D - \"https://feat-astro-migration.d3vhkvx5t3ugdn.amplifyapp.com/\")",
       "Bash(curl -s -o /dev/null -D - \"https://feat-astro-migration.d3vhkvx5t3ugdn.amplifyapp.com/en/products/deep\")",
       "Bash(curl -sL -o /dev/null -w \"%{http_code} %{url_effective}\\\\n\" \"https://feat-astro-migration.d3vhkvx5t3ugdn.amplifyapp.com/\")",
-      "Bash(curl -sL -o /dev/null -w \"%{http_code} %{url_effective}\\\\n\" \"https://feat-astro-migration.d3vhkvx5t3ugdn.amplifyapp.com/en/products/deep/\")"
+      "Bash(curl -sL -o /dev/null -w \"%{http_code} %{url_effective}\\\\n\" \"https://feat-astro-migration.d3vhkvx5t3ugdn.amplifyapp.com/en/products/deep/\")",
+      "Bash(nslookup -type=NS newed.net 8.8.8.8)",
+      "Bash(nslookup -type=NS newed.net 1.1.1.1)",
+      "Bash(nslookup -type=TXT newed.net 8.8.8.8)",
+      "Bash(curl -s -o /dev/null -D - \"https://newed.net/\")",
+      "Bash(curl -s -o /dev/null -D - \"https://www.newed.net/\")",
+      "Bash(curl -s -o /dev/null -w \"status: %{http_code}\\\\n\" \"https://www.newed.net/zzz-no-such-page\")",
+      "Bash(curl -sL -o /dev/null -w \"%{http_code} %{url_effective}\\\\n\" \"https://newed.net/\")",
+      "Bash(curl -s -o /dev/null -D - \"https://www.newed.net/zzz-no-such-page\")",
+      "Bash(curl -sL -o /dev/null -w \"%{http_code} %{url_effective}\\\\n\" \"https://www.newed.net/zzz-no-such-page\")",
+      "Bash(curl -s -o /dev/null -D - \"https://www.newed.net/zzz-no-such-page/\")"
     ],
     "additionalDirectories": [
       "C:\\Users\\tkong\\Downloads"

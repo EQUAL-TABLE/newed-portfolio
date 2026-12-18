@@ -86,8 +86,8 @@ export const ja = {
   products: {
     deep: {
       badge: '誰もが愛するSweet & Nutty',
-      name: 'ニュードドリップバッグ ディープエディション',
-      nameHead: 'ニュードドリップバッグ',
+      name: 'ドリップバッグ ディープエディション',
+      nameHead: 'ニュード ドリップバッグ',
       nameAccent: 'ディープエディション',
       nameTail: 'コーヒー',
       price: '1,980円', // TODO: Qoo10 Japan 판매채널 확정 시 JPY 가격으로 교체
@@ -98,8 +98,8 @@ export const ja = {
     },
     bright: {
       badge: 'みずみずしいフルーツの香り、Fruity',
-      name: 'ニュードドリップバッグ ブライトエディション',
-      nameHead: 'ニュードドリップバッグ',
+      name: 'ドリップバッグ ブライトエディション',
+      nameHead: 'ニュード ドリップバッグ',
       nameAccent: 'ブライトエディション',
       nameTail: 'コーヒー',
       price: '1,980円', // TODO: Qoo10 Japan 판매채널 확정 시 JPY 가격으로 교체
@@ -110,8 +110,8 @@ export const ja = {
     },
     decaf: {
       badge: '限界を超えた新しいDecaf',
-      name: 'ニュードドリップバッグ デカフェエディション',
-      nameHead: 'ニュードドリップバッグ',
+      name: 'ドリップバッグ デカフェエディション',
+      nameHead: 'ニュード ドリップバッグ',
       nameAccent: 'デカフェエディション',
       nameTail: 'コーヒー',
       price: '1,980円', // TODO: Qoo10 Japan 판매채널 확정 시 JPY 가격으로 교체
@@ -122,8 +122,8 @@ export const ja = {
     },
     daily: {
       badge: '6種類の味を一度に楽しめるCollection',
-      name: 'ニュードドリップバッグ デイリーコレクション',
-      nameHead: 'ニュードドリップバッグ',
+      name: 'ドリップバッグ デイリーコレクション',
+      nameHead: 'ニュード ドリップバッグ',
       nameAccent: 'デイリーコレクション',
       nameTail: 'コーヒー',
       price: '5,350円', // TODO: Qoo10 Japan 판매채널 확정 시 JPY 가격으로 교체
