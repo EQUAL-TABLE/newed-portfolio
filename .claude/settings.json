@@ -54,7 +54,19 @@
       "Bash(curl -sL -o /dev/null -w \"%{http_code} %{url_effective}\\\\n\" \"https://newed.net/\")",
       "Bash(curl -s -o /dev/null -D - \"https://www.newed.net/zzz-no-such-page\")",
       "Bash(curl -sL -o /dev/null -w \"%{http_code} %{url_effective}\\\\n\" \"https://www.newed.net/zzz-no-such-page\")",
-      "Bash(curl -s -o /dev/null -D - \"https://www.newed.net/zzz-no-such-page/\")"
+      "Bash(curl -s -o /dev/null -D - \"https://www.newed.net/zzz-no-such-page/\")",
+      "Bash(curl -s -o /dev/null -D - \"https://www.newed.net/zzz-no-such-page-v2\")",
+      "Bash(curl -s -o /dev/null -D - \"https://www.newed.net/zzz-no-such-page-v2/\")",
+      "Bash(curl -sL -o /dev/null -w \"최종상태:%{http_code} 최종URL:%{url_effective}\\\\n\" \"https://www.newed.net/zzz-no-such-page-v2\")",
+      "Bash(curl -s -o /dev/null -w \"www root: %{http_code}\\\\n\" \"https://www.newed.net/\")",
+      "Bash(curl -sL -o /dev/null -w \"apex: %{http_code} -> %{url_effective}\\\\n\" \"https://newed.net/\")",
+      "Bash(curl -s -o /dev/null -w \"/en \\(비슬래시\\): %{http_code}\\\\n\" \"https://www.newed.net/en\")",
+      "Bash(curl -s -o /dev/null -D - \"https://www.newed.net/en/products/deep/\")",
+      "Bash(curl -s -o /dev/null -w \"/ja/brand: %{http_code}\\\\n\" \"https://www.newed.net/ja/brand\")",
+      "Bash(python3 -c ' *)",
+      "Bash(nslookup www.newed.net 8.8.8.8)",
+      "Bash(curl -s -o /dev/null -D - --max-time 10 \"https://www.newed.net/en\")",
+      "Bash(echo \"curl exit code: $?\")"
     ],
     "additionalDirectories": [
       "C:\\Users\\tkong\\Downloads"

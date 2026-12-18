@@ -89,7 +89,7 @@ export const ja = {
       name: 'ドリップバッグ ディープエディション',
       nameHead: 'ニュード ドリップバッグ',
       nameAccent: 'ディープエディション',
-      nameTail: 'コーヒー',
+      nameTail: '',
       price: '1,980円', // TODO: Qoo10 Japan 판매채널 확정 시 JPY 가격으로 교체
       description:
         '誰もが愛するSweet & Nuttyの風味で<br />迷わず選べるラインナップ 🍫<br /><br />🍊 定番の組み合わせを現代的に再解釈した、オランジュショコラ<br />🍪 知っている味だからこそハマる、クリーミーナッツ',
@@ -101,7 +101,7 @@ export const ja = {
       name: 'ドリップバッグ ブライトエディション',
       nameHead: 'ニュード ドリップバッグ',
       nameAccent: 'ブライトエディション',
-      nameTail: 'コーヒー',
+      nameTail: '',
       price: '1,980円', // TODO: Qoo10 Japan 판매채널 확정 시 JPY 가격으로 교체
       description:
         'みずみずしいフルーツの香りを存分に引き出したFruity & Richラインナップ 🍋‍🟩<br /><br />🍨 口に広がる爽やかな清涼感、ライチソルベ<br />🍑 物語を纏ったプレミアムスイーツ、ピーチメルバ',
@@ -113,7 +113,7 @@ export const ja = {
       name: 'ドリップバッグ デカフェエディション',
       nameHead: 'ニュード ドリップバッグ',
       nameAccent: 'デカフェエディション',
-      nameTail: 'コーヒー',
+      nameTail: '',
       price: '1,980円', // TODO: Qoo10 Japan 판매채널 확정 시 JPY 가격으로 교체
       description:
         'デカフェの限界を超えたChocolate & Teaラインナップ 🌿<br /><br />🍫 忙しい一日の終わりにぴったりの、まろやかな一杯、ピスタチオガナッシュ<br />🍵 爽やかさを超えた特別感、アプリコットアトリエ',
@@ -125,7 +125,7 @@ export const ja = {
       name: 'ドリップバッグ デイリーコレクション',
       nameHead: 'ニュード ドリップバッグ',
       nameAccent: 'デイリーコレクション',
-      nameTail: 'コーヒー',
+      nameTail: '',
       price: '5,350円', // TODO: Qoo10 Japan 판매채널 확정 시 JPY 가격으로 교체
       description:
         '6種類の味を一度に楽しめるコレクション💕<br /><br />贈る瞬間のときめきと受け取る瞬間の喜びがいっぱいのギフトで<br />一年間伝えられなかった感謝の気持ちを伝えてみませんか 🎁',

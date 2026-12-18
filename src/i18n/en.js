@@ -88,7 +88,7 @@ export const en = {
       name: 'NEWED Drip Bag Deep Edition',
       nameHead: 'NEWED Drip Bag',
       nameAccent: 'Deep Edition',
-      nameTail: ' Coffee',
+      nameTail: ' ',
       price: '14,000KRW', // TODO: Amazon 판매채널 확정 시 USD 가격으로 교체
       description:
         'A lineup you can pick without hesitation,<br /> built around the Sweet & Nutty flavors everyone loves 🍫<br /><br />🍊 Orange Chocolat — a modern reinterpretation of a proven pairing<br />🍪 Creamy Nut — a familiar flavor you won\'t be able to resist',
@@ -100,7 +100,7 @@ export const en = {
       name: 'NEWED Drip Bag Bright Edition',
       nameHead: 'NEWED Drip Bag',
       nameAccent: 'Bright Edition',
-      nameTail: ' Coffee',
+      nameTail: ' ',
       price: '14,000KRW', // TODO: Amazon 판매채널 확정 시 USD 가격으로 교체
       description:
         'A Fruity & Rich lineup that brings out the full aroma of fresh fruit 🍋‍🟩<br /><br />🍨 Lychee Sorbet — an instant burst of refreshment<br />🍑 Peach Melba — a premium dessert with a story to tell',
@@ -112,7 +112,7 @@ export const en = {
       name: 'NEWED Drip Bag Decaf Edition',
       nameHead: 'NEWED Drip Bag',
       nameAccent: 'Decaf Edition',
-      nameTail: ' Coffee',
+      nameTail: ' ',
       price: '14,000KRW', // TODO: Amazon 판매채널 확정 시 USD 가격으로 교체
       description:
         'A Chocolate & Tea lineup that redefines decaf 🌿<br /><br />🍫 Pistachio Ganache — the smoothest cup to end a busy day<br />🍵 Apricot Atelier — something special that goes beyond refreshing',
@@ -124,7 +124,7 @@ export const en = {
       name: 'NEWED Drip Bag Daily Collection',
       nameHead: 'NEWED Drip Bag',
       nameAccent: 'Daily Collection',
-      nameTail: ' Coffee',
+      nameTail: ' ',
       price: '36,000KRW', // TODO: Amazon 판매채널 확정 시 USD 가격으로 교체
       description:
         'Six different flavors in one collection 💕<br /><br />A gift that\'s as exciting to give as it is to receive —<br />share the thanks you haven\'t had a chance to express this year 🎁',

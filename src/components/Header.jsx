@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import txtLogoColor from '../assets/images/txtLogo_color.png?url'
 import { trackMenuClick, trackShopClick, trackInstagramClick } from '../lib/analytics'
-import { localizedPath, toLocaleRelativePath, LOCALES } from '../lib/seoUrls'
+import { localeUrl, localizedPath, toLocaleRelativePath, LOCALES } from '../lib/seoUrls'
 
 const LANG_LABEL = { ko: '한국어', en: 'English', ja: '日本語' }
 
@@ -51,7 +51,7 @@ function LangSwitcher({ pathname, dict }) {
               key={l}
               role="menuitem"
               className={l === dict.locale ? 'active' : ''}
-              href={localizedPath(l, relativePath)}
+              href={localeUrl(l, relativePath)}
               aria-current={l === dict.locale ? 'true' : undefined}
               onClick={() => {
                 trackMenuClick(`lang_${l}`, 'header')
