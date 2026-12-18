@@ -23,6 +23,11 @@ const {
 const localeRelativePath = toLocaleRelativePath(path)
 const altUrl = (l) => localeUrl(l, localeRelativePath)
 
+// GTM 컨테이너도 도메인별로 분리(kr=GTM-553DQ9ML, en/ja=newed.net 전용 GTM-K962DRRD) —
+// 호스트 조건분기로 컨테이너 1개를 공유하면 트리거 설정 실수로 kr/net 데이터가 섞일 위험이 있어
+// 컨테이너 자체를 물리적으로 분리하기로 결정(newed-net-deploy-decisions 메모 참고).
+const GTM_ID = locale === 'ko' ? 'GTM-553DQ9ML' : 'GTM-K962DRRD'
+
 const url = altUrl(locale)
 const imageUrl = image ? `${DOMAIN_BY_LOCALE[locale]}${image}` : `${DOMAIN_BY_LOCALE[locale]}/OGimage.png`
 const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : []
@@ -33,14 +38,14 @@ const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : []
 
 <head>
   <!-- Google Tag Manager -->
-  <script is:inline>(function (w, d, s, l, i) {
+  <script is:inline define:vars={{ GTM_ID }}>(function (w, d, s, l, i) {
       w[l] = w[l] || []; w[l].push({
         'gtm.start':
           new Date().getTime(), event: 'gtm.js'
       }); var f = d.getElementsByTagName(s)[0],
         j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
           'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
-    })(window, document, 'script', 'dataLayer', 'GTM-553DQ9ML');</script>
+    })(window, document, 'script', 'dataLayer', GTM_ID);</script>
   <!-- End Google Tag Manager -->
 
   <meta charset="UTF-8" />
@@ -88,7 +93,7 @@ const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : []
 
 <body>
   <!-- Google Tag Manager (noscript) -->
-  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-553DQ9ML" height="0" width="0"
+  <noscript><iframe src={`https://www.googletagmanager.com/ns.html?id=${GTM_ID}`} height="0" width="0"
       style="display:none;visibility:hidden"></iframe></noscript>
   <!-- End Google Tag Manager (noscript) -->
 
