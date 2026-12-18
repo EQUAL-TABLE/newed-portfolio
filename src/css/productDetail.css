@@ -116,11 +116,13 @@
 }
 
 /* 상세 페이지에서만: 고정 버튼이 푸터 내용을 가리지 않도록 푸터 하단 여백 확보.
-   ( .pd 바로 다음의 .footer = 상세 페이지일 때만 매칭 )
+   ProductDetail/Footer 가 각각 client:load astro-island 로 감싸져 실제 DOM에서는
+   .pd 와 .footer 가 형제가 아니므로(인접 선택자 .pd + .footer 는 매칭 안 됨),
+   :has() 로 "문서 안에 .pd 가 있으면" 을 상세 페이지 판별 조건으로 사용.
    --pd-buybar-h = 버튼바 실제 측정 높이(ProductDetail.jsx). 측정 전엔 6rem 로 폴백.
    버튼바 높이 + 여유(1.5rem)만큼 비워 버튼이 푸터 내용을 덮지 않게 함. */
-.pd + .footer {
-    padding-bottom: calc(var(--pd-buybar-h, 6rem) + 1.5rem);
+body:has(.pd) .footer {
+    padding-bottom: calc(var(--pd-buybar-h, 6rem) + 3rem);
 }
 
 /* 제품 더 알아보기 — 상세 이미지 아래(푸터 위), 현재 제품 외 나머지 제품 */
