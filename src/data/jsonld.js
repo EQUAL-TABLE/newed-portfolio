@@ -89,12 +89,11 @@ export function websiteJsonLd(dict) {
 }
 
 // 상품 상세: Product. seoImage 는 dict.seo.products[id].image(상대경로, 선택).
-// 재고: 수량 관리를 하지 않으므로 항상 InStock 고정. 리뷰/평점 필드는 newed.kr 자체 수집 데이터가
-// 없어 넣지 않음(근거 없는 aggregateRating은 검색엔진 스팸 정책 위험).
+// 재고: 수량 관리를 하지 않으므로 항상 InStock 고정. 
+// 리뷰/평점 필드는 newed.kr 자체 수집 데이터가 없어 넣지 않음(근거 없는 aggregateRating은 검색엔진 스팸 정책 위험).
 // 실제 판매는 자사몰이 아니라 카카오톡 선물하기/Qoo10 Japan 단일 채널(purchaseLinks.js)이므로
-// offers.url 은 그 구매 링크를 그대로 쓰고, 자사 배송/반품 정책(shippingDetails,
-// hasMerchantReturnPolicy)은 넣지 않습니다 — 넣으면 자사가 직접 배송/반품을 처리하는 것처럼
-// 보여 실제 판매 방식과 어긋납니다.
+// offers.url 은 그 구매 링크를 그대로 쓰고, 자사 배송/반품 정책(shippingDetails, hasMerchantReturnPolicy)은 넣지 않습니다 
+// 넣으면 자사가 직접 배송/반품을 처리하는 것처럼 보여 실제 판매 방식과 어긋납니다.
 export function productJsonLd(product, seoImage, dict) {
   return {
     '@context': 'https://schema.org',

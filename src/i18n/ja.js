@@ -75,7 +75,7 @@ export const ja = {
 
   productDetail: {
     moreTitle: 'もっと見る',
-    buyButton: '今すぐ購入',
+    buyButton: 'Qoo10でお得に購入する',
     backToTopLabel: 'トップへ戻る',
     buyBubblePrefix: '',
     buyBubbleHighlight: 'Qoo10 Japan',
