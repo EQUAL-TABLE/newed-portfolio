@@ -40,6 +40,16 @@
     word-break: break-all;
 }
 
+/* 판매 채널(카카오톡 선물하기/Qoo10 등)별 반품·교환 규정 안내 */
+.return-channel-note {
+    margin-top: 1rem;
+    margin-bottom: 0;
+    font-size: 13px;
+    line-height: 1.4;
+    letter-spacing: -0.3px;
+    color: var(--ink);
+}
+
 /* 하단 연락처 안내 */
 .return-contact {
     margin-top: 1.5rem;
@@ -79,6 +89,7 @@
 @media (max-width: 400px) {
     .return-list li,
     .return-contact,
+    .return-channel-note,
     .return-faq dt,
     .return-faq dd {
         font-size: 12px;

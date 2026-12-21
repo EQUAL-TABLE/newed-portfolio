@@ -40,7 +40,7 @@ export const en = {
   },
 
   hero: {
-    srH1: 'NEWED — vivid aroma and flavor in a single sip, specialty drip bags, vivid pleasure in every cup, twice the joy in every happy moment, decaf without compromise',
+    srH1: 'NEWED — Vividly Delicious Specialty Drip Bag Coffee for Every Joyful Moment',
     srP: 'Twice the joy in every moment — a sip that makes someone you love a little happier today. Skip the predictable gift and give a vivid pleasure they\'ll enjoy the moment they receive it. It\'s the most delicious way to share how you feel, and one they\'ll remember longer than words.',
     arrowPrev: 'Prev',
     arrowNext: 'Next',
@@ -174,6 +174,7 @@ export const en = {
   },
 
   returnPolicy: {
+    srH1: 'NEWED Returns & Refund Policy',
     refundTitle: 'Refund Policy',
     rules: [
       'Exchanges and returns are not accepted in the following cases: personal taste preference (aroma or flavor), ordering errors, or change of mind.',
@@ -182,6 +183,8 @@ export const en = {
     ],
     issuePrefix: 'If there is an issue with your order, please contact us within 7 days at',
     issueSuffix: ' with photos clearly showing the reason for exchange or return.',
+    channelNote:
+      'Each sales channel (such as KakaoTalk Gift) may also provide its own detailed return and exchange information. Please also check the return and exchange policy of the specific channel where you made your purchase.',
     contactLine1: 'Shipping / Exchange / Return inquiries: newed@equaltable.net',
     contactLine2: '(Weekdays 10:00–18:00 KST, excluding weekends and public holidays)',
     faqTitle: 'FAQ',

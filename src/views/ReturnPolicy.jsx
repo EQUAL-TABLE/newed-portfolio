@@ -9,10 +9,12 @@ export default function ReturnPolicy({ dict }) {
     trackContentView('반품·환불 정책', 'page')
   }, [])
 
-  const { rules, issuePrefix, issueSuffix, contactLine1, contactLine2, faqTitle, refundTitle } = dict.returnPolicy
+  const { srH1, rules, issuePrefix, issueSuffix, channelNote, contactLine1, contactLine2, faqTitle, refundTitle } =
+    dict.returnPolicy
 
   return (
     <main className="content return-policy">
+      <h1 className="sr-only">{srH1}</h1>
       <h2 className="section-title">{refundTitle}</h2>
 
       <ul className="return-list">
@@ -25,6 +27,8 @@ export default function ReturnPolicy({ dict }) {
           {issueSuffix}
         </li>
       </ul>
+
+      <p className="return-channel-note">{channelNote}</p>
 
       <div className="return-contact">
         <p>{contactLine1}</p>
