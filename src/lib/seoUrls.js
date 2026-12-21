@@ -11,9 +11,15 @@ export const PREFIX_BY_LOCALE = { ko: '', en: '/en', ja: '/ja' }
 
 export const LOCALES = ['ko', 'en', 'ja']
 
-/** 로케일 공통 경로(예: /products/deep)를 해당 로케일의 정본 URL로 조립합니다. */
+/** 로케일 공통 경로(예: /products/deep)를 해당 로케일의 정본 URL로 조립합니다.
+ * prefix 가 있는 로케일(en/ja)의 홈('/')은 
+ * prefix 자체가 이미 루트를 나타내므로 '/' 를 더 붙이지 않습니다 
+ * 그렇지 않으면 "/en/" 처럼 실제로는 301 리다이렉트되는 URL이 만들어져
+ * canonical·hreflang·sitemap에 트레일링 슬래시 없는 URL과 다른(리다이렉트되는) 주소가 실림. */
 export function localeUrl(locale, localeRelativePath) {
-  return `${DOMAIN_BY_LOCALE[locale]}${PREFIX_BY_LOCALE[locale]}${localeRelativePath}`
+  const prefix = PREFIX_BY_LOCALE[locale] ?? ''
+  const path = prefix && localeRelativePath === '/' ? '' : localeRelativePath
+  return `${DOMAIN_BY_LOCALE[locale]}${prefix}${path}`
 }
 
 /** 로케일 접두사가 포함된 실제 경로(예: /en/products/deep/)를 로케일 공통 경로로 정규화합니다.
