@@ -1,0 +1,177 @@
+/*
+  제품 상세 "제품 상세 정보" 아코디언 전용 스타일.
+  상세 이미지(설명/식품표시사항)에만 있던 텍스트를 실제 텍스트로도 제공하는 섹션 —
+  .pd-info/.pd-more 와 같은 좌우 패딩(1.25rem)을 맞춰 페이지 톤에 맞춥니다.
+*/
+
+.pd-accordion {
+    padding: 0 1.25rem 2rem;
+}
+
+.pd-accordion-summary {
+    cursor: pointer;
+    list-style: none;
+    font-size: 1rem;               /* text: px */
+    font-weight: 600;
+    padding: 1.25rem 0;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.pd-accordion-summary::-webkit-details-marker {
+    display: none;
+}
+.pd-accordion-summary::after {
+    content: '+';
+    font-size: 1.25rem;
+    font-weight: 400;
+    margin-left: 1rem;
+}
+.pd-accordion[open] > .pd-accordion-summary::after {
+    content: '−';
+}
+
+.pd-accordion-body {
+    padding-top: 2.5rem;
+}
+
+.pd-accordion-section + .pd-accordion-section {
+    margin-top: 3rem;
+}
+
+.pd-accordion-heading {
+    font-size: 1rem;               /* text: px */
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+.pd-accordion-lead {
+    font-size: 0.75rem;               /* text: px */
+    color: rgba(0, 0, 0, 0.6);
+    margin-bottom: 1.25rem;
+}
+
+/* CHECK POINT 3항목 */
+.pd-accordion-points {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+.pd-accordion-points li {
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+}
+.pd-accordion-points strong {
+    font-size: 0.75rem;               /* text: px */
+    font-weight: 700;
+    color: var(--ink);
+}
+.pd-accordion-points span {
+    font-size: 0.75rem;               /* text: px */
+    line-height: 1.6;
+    color: rgba(0, 0, 0, 0.7);
+}
+.pd-accordion-footnote {
+    margin-top: 0.5rem;
+    font-size: 0.6875rem;               /* text: px */
+    line-height: 1.4;
+    color: rgba(0, 0, 0, 0.45);
+}
+
+/* 구성 안내 — 맛 이름 + 설명 */
+.pd-accordion-composition {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+.pd-accordion-composition-item dt {
+    font-size: 0.75rem;               /* text: px */
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 0.25rem;
+}
+.pd-accordion-composition-item dd {
+    font-size: 0.75rem;               /* text: px */
+    line-height: 1.6;
+    color: rgba(0, 0, 0, 0.7);
+    margin: 0;
+}
+
+/* 식품 표시사항 — 단일 상품: 라벨/값 목록 */
+.pd-accordion-labeling {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+.pd-accordion-labeling > div {
+    display: flex;
+    gap: 0.75rem;
+    font-size: 0.75rem;               /* text: px */
+    line-height: 1.5;
+}
+.pd-accordion-labeling dt {
+    flex: 0 0 auto;
+    width: 6.5rem;
+    font-weight: 700;
+    color: var(--ink);
+}
+.pd-accordion-labeling dd {
+    flex: 1 1 auto;
+    margin: 0;
+    color: rgba(0, 0, 0, 0.7);
+    word-break: break-word;
+}
+
+/* 식품 표시사항 — 데일리 컬렉션(다중 품목): 가로 스크롤 테이블 */
+.pd-accordion-table-wrap {
+    overflow-x: auto;
+    margin-bottom: 1.5rem;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+.pd-accordion-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.6875rem;               /* text: px */
+    white-space: nowrap;
+}
+.pd-accordion-table th,
+.pd-accordion-table td {
+    padding: 0.6rem 0.75rem;
+    text-align: left;
+    white-space: normal;
+}
+.pd-accordion-table th {
+    font-weight: 700;
+    background: var(--cream);
+    white-space: nowrap;
+}
+.pd-accordion-table tr:last-child td {
+    border-bottom: none;
+}
+
+/* 일본어 페이지: Pretendard 로 강제한 요소들을 Noto Sans JP 로 전환 */
+html[lang="ja"] .pd-accordion-summary,
+html[lang="ja"] .pd-accordion-lead,
+html[lang="ja"] .pd-accordion-points span,
+html[lang="ja"] .pd-accordion-points strong,
+html[lang="ja"] .pd-accordion-footnote,
+html[lang="ja"] .pd-accordion-composition-item dd,
+html[lang="ja"] .pd-accordion-labeling,
+html[lang="ja"] .pd-accordion-table {
+    font-family: 'Noto Sans JP', sans-serif;
+}
+
+/* 단일 브레이크포인트 (400px 이하): 텍스트(px)만 축소 */
+@media (max-width: 400px) {
+    .pd-accordion-summary { font-size: 14px; }
+    .pd-accordion-heading { font-size: 14px; }
+    .pd-accordion-labeling dt { width: 5.5rem; }
+}

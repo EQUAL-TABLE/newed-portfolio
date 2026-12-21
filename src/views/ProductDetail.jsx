@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { getProducts } from '../data/products'
 import { trackShopClick, trackContentView, trackProductClick } from '../lib/analytics'
 import { localizedPath } from '../lib/seoUrls'
+import ProductAccordion from '../components/ProductAccordion'
 import '../css/productDetail.css'
 
 // 제품 상세 페이지. id 로 상품을 특정합니다(Astro getStaticPaths 가 유효한 id만 생성).
@@ -121,6 +122,10 @@ export default function ProductDetail({ id, dict }) {
         src={product.descripImg3}
         alt={`${product.name} ${dict.productDetail.detailImageAltSuffix}`}
       />
+
+      {/* 제품 상세 정보 — 상세 이미지 안에만 있던 추출법/구성/식품표시사항을 텍스트로도 제공(SEO/접근성).
+          <details>/<summary> 는 접혀 있어도 DOM 에 실제로 존재하는 콘텐츠라 검색엔진이 동등하게 색인합니다. */}
+      <ProductAccordion dict={dict} details={product.details} />
 
       {/* 제품 더 알아보기 — 현재 제품 외 나머지 제품(패키지 이미지 + 제품명) */}
       <section className="pd-more">

@@ -80,6 +80,35 @@ export const en = {
     buyBubbleHighlight: 'KakaoTalk Gift',
     buyBubbleSuffix: '',
     detailImageAltSuffix: 'detail image',
+    detailsToggle: 'See full product details',
+    compositionTitle: 'What\'s Inside',
+    labelingTitle: 'Food Labeling Information',
+    extraction: {
+      title: 'CHECK POINT',
+      lead: 'Why NEWED is a drip bag unlike any other',
+      calorieTitle: 'Vivid pleasure, no calorie guilt',
+      calorieDesc: 'No added sugar or artificial sweeteners — just the bean\'s own flavor, fully maximized.',
+      varietyTitle: 'Enjoy the variety',
+      vividTitle: 'Taste it vividly',
+      footnote:
+        '*What is the Pour Activation method? It\'s a roasting technique that designs the roast point where aroma becomes most soluble, and times the roast so the aroma settles at its peak.',
+    },
+    // 영문 라벨에서도 한국 식품 표시사항은 관례상 등록된 한글 주소/표기를 그대로 두는 경우가 많아, 
+    // 주소 등 고유명사는 번역하지 않고 원문 그대로 둡니다(검토 필요 항목 참고).
+    labelFields: {
+      productName: 'Product Name',
+      foodType: 'Food Type',
+      ingredients: 'Ingredients',
+      netWeight: 'Net Weight',
+      expiry: 'Best Before',
+      packaging: 'Packaging Material',
+      returnPlace: 'Return/Exchange',
+      reportNo: 'Product Report No.',
+      manufacturer: 'Manufacturer',
+      distributor: 'Distributor',
+      cs: 'Customer Service',
+      storage: 'Storage & Caution',
+    },
   },
 
   products: {
@@ -94,6 +123,36 @@ export const en = {
         'A lineup you can pick without hesitation,<br /> built around the Sweet & Nutty flavors everyone loves 🍫<br /><br />🍊 Orange Chocolat — a modern reinterpretation of a proven pairing<br />🍪 Creamy Nut — a familiar flavor you won\'t be able to resist',
       srOnlyDesc:
         'Discover a drip bag unlike any other — Orange Chocolat with beloved orange and chocolate notes, and Creamy Nut with its familiar yet irresistibly addictive buttery cookie aroma.',
+      details: {
+        varietyDesc: 'Each box holds 2 flavors, so you can enjoy a variety in one gift.',
+        vividDesc:
+          'Made from specialty-grade coffee beans finished with our Pour Activation method for the most vivid aroma.',
+        composition: [
+          { name: 'Orange Chocolat', desc: 'A bright citrus note drifting over the mood of deep dark chocolate' },
+          { name: 'Creamy Nut', desc: 'A creamy softness hiding behind macadamia, melting in your mouth' },
+        ],
+        // 검토 필요: 품목보고번호·제조원/유통전문판매원 지번주소는 OCR 추출값 — 실제 패키지와 대조 필요
+        labeling: {
+          foodType: 'Coffee',
+          netWeight: '40g (10g x 4ea)',
+          expiry: 'See date printed separately on package',
+          packaging: 'Outer box (paper), inner pack (PE), filter (PE+PET), clip (PP)',
+          returnPlace: 'Place of purchase',
+          reportNo: '201803724661964',
+          manufacturer: 'NUZEE Korea Co., Ltd. — 114 Sorigae-gil, Tanhyeon-myeon, Paju-si, Gyeonggi-do, 10858, Republic of Korea',
+          distributor: 'EQAULTABLE Co., Ltd. — 7-ho, 6 Jong-ro, Jongno-gu, Seoul, 03187, Republic of Korea',
+          cs: '+82-70-7954-3783',
+          storage:
+            'Store in a cool, dry place. Trace coffee sediment is harmless if consumed. This product is eligible for exchange or compensation under the Fair Trade Commission\'s consumer dispute resolution standards.',
+          items: [
+            {
+              name: 'NEWED Drip Bag Deep Edition',
+              ingredients:
+                'Coffee 97.9% (Brazil), flavoring 2.1% (dark chocolate, macadamia, vanilla, orange flavors)',
+            },
+          ],
+        },
+      },
     },
     bright: {
       badge: 'Fruity, bursting with fresh fruit aromas',
@@ -106,6 +165,35 @@ export const en = {
         'A Fruity & Rich lineup that brings out the full aroma of fresh fruit 🍋‍🟩<br /><br />🍨 Lychee Sorbet — an instant burst of refreshment<br />🍑 Peach Melba — a premium dessert with a story to tell',
       srOnlyDesc:
         'Discover a drip bag unlike any other — Lychee Sorbet with its crisp, refreshing lychee aroma, and Peach Melba with its romantic notes of peach and raspberry.',
+      details: {
+        varietyDesc: 'Each box holds 2 flavors, so you can enjoy a variety in one gift.',
+        vividDesc:
+          'Made from specialty-grade coffee beans finished with our Pour Activation method for the most vivid aroma.',
+        composition: [
+          { name: 'Lychee Sorbet', desc: 'The freshness of lychee and shine muscat, popping vividly on your tongue' },
+          { name: 'Peach Melba', desc: 'A pink story of peach and raspberry, soaked in a chilled dessert moment' },
+        ],
+        labeling: {
+          foodType: 'Coffee',
+          netWeight: '40g (10g x 4ea)',
+          expiry: 'See date printed separately on package',
+          packaging: 'Outer box (paper), inner pack (PE), filter (PE+PET), clip (PP)',
+          returnPlace: 'Place of purchase',
+          reportNo: '201803724661965',
+          manufacturer: 'NUZEE Korea Co., Ltd. — 114 Sorigae-gil, Tanhyeon-myeon, Paju-si, Gyeonggi-do, 10858, Republic of Korea',
+          distributor: 'EQAULTABLE Co., Ltd. — 7-ho, 6 Jong-ro, Jongno-gu, Seoul, 03187, Republic of Korea',
+          cs: '+82-70-7954-3783',
+          storage:
+            'Store in a cool, dry place. Trace coffee sediment is harmless if consumed. This product is eligible for exchange or compensation under the Fair Trade Commission\'s consumer dispute resolution standards.',
+          items: [
+            {
+              name: 'NEWED Drip Bag Bright Edition',
+              ingredients:
+                'Coffee 98.3% (Brazil), flavoring 1.7% (lychee, peach, raspberry, shine muscat, orange, vanilla flavors)',
+            },
+          ],
+        },
+      },
     },
     decaf: {
       badge: 'A new kind of decaf, without compromise',
@@ -118,6 +206,34 @@ export const en = {
         'A Chocolate & Tea lineup that redefines decaf 🌿<br /><br />🍫 Pistachio Ganache — the smoothest cup to end a busy day<br />🍵 Apricot Atelier — something special that goes beyond refreshing',
       srOnlyDesc:
         'Discover a drip bag unlike any other — Pistachio Ganache with its silky pistachio and chocolate aroma, and Apricot Atelier with its crisp apricot and black tea notes.',
+      details: {
+        varietyDesc: 'Each box holds 2 flavors, so you can enjoy a variety in one gift.',
+        vividDesc: 'Made from decaf coffee beans finished with our Pour Activation method for the most vivid aroma.',
+        composition: [
+          { name: 'Pistachio Ganache', desc: 'Melting ganache chocolate and nutty pistachio, filling your mouth' },
+          { name: 'Apricot Atelier', desc: 'A gentle black tea aroma and the brightness of apricot, swaying pleasantly' },
+        ],
+        labeling: {
+          foodType: 'Coffee',
+          netWeight: '40g (10g x 4ea)',
+          expiry: 'See date printed separately on package',
+          packaging: 'Outer box (paper), inner pack (PE), filter (PE+PET), clip (PP)',
+          returnPlace: 'Place of purchase',
+          reportNo: '201803724661989',
+          manufacturer: 'NUZEE Korea Co., Ltd. — 114 Sorigae-gil, Tanhyeon-myeon, Paju-si, Gyeonggi-do, 10858, Republic of Korea',
+          distributor: 'EQAULTABLE Co., Ltd. — 7-ho, 6 Jong-ro, Jongno-gu, Seoul, 03187, Republic of Korea',
+          cs: '+82-70-7954-3783',
+          storage:
+            'Store in a cool, dry place. Trace coffee sediment is harmless if consumed. This product is eligible for exchange or compensation under the Fair Trade Commission\'s consumer dispute resolution standards.',
+          items: [
+            {
+              name: 'NEWED Drip Bag Decaf Edition',
+              ingredients:
+                'Coffee 98.2% (Colombia), flavoring 1.8% (pistachio, apricot, black tea, brown sugar, dark chocolate, vanilla flavors)',
+            },
+          ],
+        },
+      },
     },
     daily: {
       badge: 'Six flavors in one Collection',
@@ -130,6 +246,38 @@ export const en = {
         'Six different flavors in one collection 💕<br /><br />A gift that\'s as exciting to give as it is to receive —<br />share the thanks you haven\'t had a chance to express this year 🎁',
       srOnlyDesc:
         'A collection of 6 flavors in one set — a gift that\'s as exciting to give as it is to receive. Share the thanks you haven\'t had a chance to express this year.',
+      details: {
+        varietyDesc: 'Each box holds all 6 flavors, so you can enjoy every variety in one gift.',
+        vividDesc:
+          'Made from specialty-grade coffee beans finished with our Pour Activation method for the most vivid aroma.',
+        composition: [
+          { name: 'Orange Chocolat', desc: 'A bright citrus note drifting over the mood of deep dark chocolate' },
+          { name: 'Creamy Nut', desc: 'A creamy softness hiding behind macadamia, melting in your mouth' },
+          { name: 'Lychee Sorbet', desc: 'The freshness of lychee and shine muscat, popping vividly on your tongue' },
+          { name: 'Peach Melba', desc: 'A pink story of peach and raspberry, soaked in a chilled dessert moment' },
+          { name: 'Pistachio Ganache', desc: 'Melting ganache chocolate and nutty pistachio, filling your mouth' },
+          { name: 'Apricot Atelier', desc: 'A gentle black tea aroma and the brightness of apricot, swaying pleasantly' },
+        ],
+        labeling: {
+          foodType: 'Coffee',
+          expiry: 'See date printed separately on package',
+          packaging: 'Outer box (paper), inner pack (PE), filter (PE+PET), clip (PP)',
+          returnPlace: 'Place of purchase',
+          manufacturer: 'NUZEE Korea Co., Ltd. — 114 Sorigae-gil, Tanhyeon-myeon, Paju-si, Gyeonggi-do, 10858, Republic of Korea',
+          distributor: 'EQAULTABLE Co., Ltd. — 7-ho, 6 Jong-ro, Jongno-gu, Seoul, 03187, Republic of Korea',
+          cs: '+82-70-7954-3783',
+          storage:
+            'Store in a cool, dry place. Trace coffee sediment is harmless if consumed. This product is eligible for exchange or compensation under the Fair Trade Commission\'s consumer dispute resolution standards.',
+          items: [
+            { name: 'NEWED Drip Bag Orange Chocolat', netWeight: '20g (10g x 2ea)', ingredients: 'Coffee 97.8% (Brazil), flavoring 2.2% (dark chocolate, orange, vanilla flavors)', reportNo: '201803724661963' },
+            { name: 'NEWED Drip Bag Creamy Nut', netWeight: '20g (10g x 2ea)', ingredients: 'Coffee 98% (Brazil), flavoring 2% (macadamia, vanilla, dark chocolate flavors)', reportNo: '201803724661962' },
+            { name: 'NEWED Drip Bag Peach Melba', netWeight: '20g (10g x 2ea)', ingredients: 'Coffee 98.3% (Brazil), flavoring 1.7% (peach, raspberry, vanilla flavors)', reportNo: '201803724661961' },
+            { name: 'NEWED Drip Bag Lychee Sorbet', netWeight: '20g (10g x 2ea)', ingredients: 'Coffee 98.3% (Brazil), flavoring 1.7% (lychee, shine muscat, orange flavors)', reportNo: '201803724661960' },
+            { name: 'NEWED Drip Bag Pistachio Ganache', netWeight: '20g (10g x 2ea)', ingredients: 'Coffee 98.2% (Colombia), flavoring 1.8% (pistachio, brown sugar, dark chocolate flavors)', reportNo: '201803724661987' },
+            { name: 'NEWED Drip Bag Apricot Atelier', netWeight: '20g (10g x 2ea)', ingredients: 'Coffee 98.2% (Colombia), flavoring 1.8% (apricot, black tea, vanilla flavors)', reportNo: '201803724661988' },
+          ],
+        },
+      },
     },
   },
 
