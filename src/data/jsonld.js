@@ -3,7 +3,7 @@
 
 import { getProductsCore } from './productsCore.js'
 import { getProductShopLink, BRAND_SHOP_LINK } from './purchaseLinks.js'
-import { localeUrl } from '../lib/seoUrls.js'
+import { localeUrl, DOMAIN_BY_LOCALE } from '../lib/seoUrls.js'
 
 // 로케일별 결제 통화 — 
 // ko/en 은 아직 KRW 표기(dict.products 참고), 
@@ -17,10 +17,10 @@ export function organizationJsonLd(dict) {
     '@context': 'https://schema.org',
     '@type': 'Organization',
     name: dict.jsonld.orgName,
-    alternateName: ['뉴드', 'NEWED'],
+    alternateName: dict.jsonld.alternateName,
     legalName: dict.jsonld.legalName,
     url: localeUrl(dict.locale, '/'),
-    logo: localeUrl(dict.locale, '/OGimage.png'),
+    logo: `${DOMAIN_BY_LOCALE[dict.locale]}/OGimage.png`,
     contactPoint: {
       '@type': 'ContactPoint',
       email: dict.contactEmail,
@@ -101,7 +101,7 @@ export function productJsonLd(product, seoImage, dict) {
     '@type': 'Product',
     name: product.name,
     description: product.description.replace(/<\/?br\s*\/?>/gi, ' ').trim(),
-    image: seoImage ? localeUrl(dict.locale, seoImage) : undefined,
+    image: seoImage ? `${DOMAIN_BY_LOCALE[dict.locale]}${seoImage}` : undefined,
     brand: { '@type': 'Brand', name: dict.jsonld.orgName },
     offers: {
       '@type': 'Offer',

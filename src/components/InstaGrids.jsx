@@ -19,7 +19,11 @@ export default function InstaGrids({ dict }) {
             rel="noopener noreferrer"
             onClick={() => trackInstagramClick('feed', post.link, i)}
           >
-            <img src={post.img} alt={post.alt} loading="lazy" />
+            <img
+              src={post.img}
+              alt={dict.locale === 'ko' ? post.alt : dict.instagram.thumbnailAlt}
+              loading="lazy"
+            />
           </a>
         ))}
       </div>

@@ -10,6 +10,7 @@ export const en = {
     brand: 'BRAND',
     product: 'PRODUCTS',
     event: 'INSTAGRAM',
+    langSwitcherLabel: 'Select language',
   },
 
   footer: {
@@ -46,7 +47,6 @@ export const en = {
     arrowNext: 'Next',
     slides: [
       { id: 'slide-5', headline: 'DAILY <br /> COLLECTION', caption: 'Share your gratitude with the Daily Collection' },
-      { id: 'slide-1', headline: '', caption: '' },
       { id: 'slide-2', headline: 'FIRST SIP <br />THAT FEELING', caption: 'A vivid pleasure that blooms with every sip' },
       { id: 'slide-3', headline: 'JUST TASTE', caption: 'Double the joy of every happy moment' },
       { id: 'slide-4', headline: 'DECAF EDITION', caption: 'Decaf without compromise' },
@@ -70,6 +70,7 @@ export const en = {
 
   instagram: {
     sectionTitle: 'A fresh start with NEWED',
+    thumbnailAlt: 'NEWED official Instagram post',
   },
 
   productDetail: {
@@ -340,8 +341,26 @@ export const en = {
 
   faq: [
     {
-      question: '',
-      answer: '',
+      question: 'How much does shipping cost?',
+      answer: 'Shipping is free nationwide within Korea. However, delivery is not available to Jeju Island or other remote island areas.',
+    },
+    {
+      question: 'How long does delivery take?',
+      answer: 'Please allow 1–3 days for processing and 1–5 days for delivery after the order ships.',
+    },
+    {
+      question: 'Can I exchange or return an item simply because I changed my mind?',
+      answer:
+        'Exchanges and returns are not accepted due to personal taste preference (aroma or flavor), ordering errors, or change of mind. This also applies if the package has been opened, the packaging is damaged, or the product has been used and has lost value.',
+    },
+    {
+      question: 'What should I do if there is a problem with my order?',
+      answer:
+        'If there is a defect, please contact us at newed@equaltable.net within 7 days of receipt, along with photos clearly showing the reason for the exchange or return.',
+    },
+    {
+      question: 'Where can I ask about shipping, exchanges, or returns?',
+      answer: 'Please contact us at newed@equaltable.net (Weekdays 10:00–18:00 KST, excluding weekends and public holidays).',
     },
   ],
 
@@ -402,6 +421,7 @@ export const en = {
 
   jsonld: {
     orgName: 'NEWED',
+    alternateName: ['뉴드', 'NEWED'],
     legalName: 'EQUALTABLE Inc.',
   },
 }

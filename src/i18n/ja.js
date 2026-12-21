@@ -10,6 +10,7 @@ export const ja = {
     brand: 'BRAND',
     product: 'PRODUCTS',
     event: 'INSTAGRAM',
+    langSwitcherLabel: '言語を選択',
   },
 
   footer: {
@@ -40,13 +41,12 @@ export const ja = {
   },
 
   hero: {
-    srH1: 'NEWED ニュード — 楽しいひとときを鮮やかに彩るスペシャルティドリップバッグコーヒー',
+    srH1: 'NEWED（ニュード）— 韓国発フレーバードリップバッグコーヒー',
     srP: '楽しいひとときを二倍に、大切な人の今日を少し明るくする一口。ありきたりなギフトではなく、受け取った瞬間に気分が良くなる鮮やかな喜びを。言葉より長く記憶に残る、心を伝える一番美味しい方法。',
     arrowPrev: '前へ',
     arrowNext: '次へ',
     slides: [
       { id: 'slide-5', headline: 'DAILY <br /> COLLECTION', caption: 'デイリーコレクションで感謝の気持ちを' },
-      { id: 'slide-1', headline: '', caption: '' },
       { id: 'slide-2', headline: 'FIRST SIP <br />THAT FEELING', caption: '口の中に広がる鮮やかな喜び' },
       { id: 'slide-3', headline: 'JUST TASTE', caption: '楽しいひとときを二倍に' },
       { id: 'slide-4', headline: 'DECAF EDITION', caption: '限界を超えたデカフェコーヒー' },
@@ -63,13 +63,14 @@ export const ja = {
   },
 
   productsPage: {
-    h1: 'ニュードドリップバッグコーヒー3種セット — ありきたりなギフトではなく、受け取った瞬間に気分が良くなるユニークなギフトを。',
+    h1: 'ニュードドリップバッグコーヒー全6種のラインナップ — ありきたりなギフトではなく、受け取った瞬間に気分が良くなるユニークなギフトを。',
     p: '誰もが好きな味のディープエディションは、みんなに喜ばれる誕生日ギフトに。みずみずしいフルーツの香りのブライトエディションは、気分を切り替える気軽なプチギフトに。限界を超えたデカフェエディションは、2,000円前後で贈れる引っ越し祝いに。',
     sectionTitle: '楽しさをチャージする多彩なラインナップ',
   },
 
   instagram: {
     sectionTitle: 'ニュードと、新しいはじまりを。',
+    thumbnailAlt: 'ニュード公式Instagram投稿',
   },
 
   productDetail: {
@@ -334,8 +335,26 @@ export const ja = {
   },
   faq: [
     {
-      question: '',
-      answer: '',
+      question: '配送料はいくらですか？',
+      answer: '配送料はご購入いただく販売チャネル（Qoo10 Japanなど）の規定に従います。詳細は購入時の販売ページをご確認ください。',
+    },
+    {
+      question: '配送にはどのくらいかかりますか？',
+      answer: '出荷までに1〜3日、出荷後の配送に1〜5日ほどかかります（販売チャネルやお届け先により異なる場合があります）。',
+    },
+    {
+      question: '単純な好みの変化でも交換・返品はできますか？',
+      answer:
+        'お客様の好み（香り・味）、ご注文間違い、お客様都合による交換・返品はお受けできません。開封された場合や包装が破損した場合、ご使用により商品価値が減少した場合も同様です。',
+    },
+    {
+      question: '商品に問題があった場合はどうすればいいですか？',
+      answer:
+        '商品に不具合がある場合は、交換・返品の理由が確認できる写真とともに、お受け取りから7日以内にnewed@equaltable.netまでご連絡ください。',
+    },
+    {
+      question: '配送・交換・返品に関するお問い合わせはどこにすればいいですか？',
+      answer: 'newed@equaltable.net までご連絡ください（平日10:00〜18:00（韓国時間）、土日・韓国の祝日を除く）。',
     },
   ],
 
@@ -396,6 +415,7 @@ export const ja = {
 
   jsonld: {
     orgName: 'NEWED ニュード',
+    alternateName: ['ニュード', 'NEWED'],
     legalName: 'EQUALTABLE Inc.',
   },
 }

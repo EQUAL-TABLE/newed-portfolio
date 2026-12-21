@@ -36,7 +36,7 @@ function LangSwitcher({ pathname, dict }) {
         className="lang-toggle"
         aria-haspopup="true"
         aria-expanded={open}
-        aria-label="언어 선택"
+        aria-label={dict.nav.langSwitcherLabel}
         onClick={() => setOpen((v) => !v)}
       >
         <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" className="bi bi-globe" viewBox="0 0 16 16">

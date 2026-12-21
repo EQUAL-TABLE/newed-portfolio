@@ -11,6 +11,7 @@ export const ko = {
     brand: '브랜드',
     product: '제품',
     event: '이벤트',
+    langSwitcherLabel: '언어 선택',
   },
 
   footer: {
@@ -75,6 +76,7 @@ export const ko = {
 
   instagram: {
     sectionTitle: '뉴드와 함께하는 새로운 시작',
+    thumbnailAlt: '뉴드 공식 인스타그램 게시물',
   },
 
   productDetail: {
@@ -430,6 +432,7 @@ export const ko = {
 
   jsonld: {
     orgName: '뉴드 NEWED',
+    alternateName: ['뉴드', 'NEWED'],
     legalName: '주식회사 이퀄테이블',
   },
 }
