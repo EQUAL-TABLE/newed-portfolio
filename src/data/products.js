@@ -47,9 +47,9 @@ import decafDescripImg3Ja from '../assets/images/ja/decaf-productDetail-3.webp?u
 import dailyThumbImg from '../assets/images/daily-thumbImg-300-300.png?url';
 import dailyProductImg from '../assets/images/daily-productImg-656-656.png?url';
 import dailyPackage from '../assets/images/daily_package.webp?url';
-import dailyDescripImg1Ko from '../assets/images/kr/daily-productDetail-1.webp?url';
-import dailyDescripImg1En from '../assets/images/en/daily-productDetail-1.webp?url';
-import dailyDescripImg1Ja from '../assets/images/ja/daily-productDetail-1.webp?url';
+import dailyDescripImg1Ko from '../assets/images/kr/daily-productDetail-1.png?url';
+import dailyDescripImg1En from '../assets/images/en/daily-productDetail-1.png?url';
+import dailyDescripImg1Ja from '../assets/images/ja/daily-productDetail-1.png?url';
 import dailyDescripImg2Ko from '../assets/images/kr/daily-productDetail-2.webp?url';
 import dailyDescripImg2En from '../assets/images/en/daily-productDetail-2.webp?url';
 import dailyDescripImg2Ja from '../assets/images/ja/daily-productDetail-2.webp?url';
