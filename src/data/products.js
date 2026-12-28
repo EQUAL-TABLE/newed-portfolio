@@ -7,13 +7,13 @@ import deepPackage from '../assets/images/deep_package.webp?url';
 // 나중에 로케일별 실제 상세 이미지가 나오면 해당 폴더의 파일만 교체하면 됩니다.
 import deepDescripImg1Ko from '../assets/images/kr/deep-productDetail-1.webp?url';
 import deepDescripImg1En from '../assets/images/en/deep-productDetail-1.webp?url';
-import deepDescripImg1Ja from '../assets/images/ja/deep-productDetail-1.webp?url';
+import deepDescripImg1Ja from '../assets/images/ja/deep-productDetail-1.png?url';
 import deepDescripImg2Ko from '../assets/images/kr/deep-productDetail-2.webp?url';
 import deepDescripImg2En from '../assets/images/en/deep-productDetail-2.webp?url';
-import deepDescripImg2Ja from '../assets/images/ja/deep-productDetail-2.webp?url';
+import deepDescripImg2Ja from '../assets/images/ja/deep-productDetail-2.png?url';
 import deepDescripImg3Ko from '../assets/images/kr/deep-productDetail-3.webp?url';
 import deepDescripImg3En from '../assets/images/en/deep-productDetail-3.webp?url';
-import deepDescripImg3Ja from '../assets/images/ja/deep-productDetail-3.webp?url';
+import deepDescripImg3Ja from '../assets/images/ja/deep-productDetail-3.png?url';
 
 // bright 이미지 =================
 import brightThumbImg from '../assets/images/bright-thumbImg-300-300.png?url';
@@ -21,13 +21,13 @@ import brightProductImg from '../assets/images/bright-productImg-656-656.png?url
 import brightPackage from '../assets/images/bright_package.webp?url';
 import brightDescripImg1Ko from '../assets/images/kr/bright-productDetail-1.webp?url';
 import brightDescripImg1En from '../assets/images/en/bright-productDetail-1.webp?url';
-import brightDescripImg1Ja from '../assets/images/ja/bright-productDetail-1.webp?url';
+import brightDescripImg1Ja from '../assets/images/ja/bright-productDetail-1.png?url';
 import brightDescripImg2Ko from '../assets/images/kr/bright-productDetail-2.webp?url';
 import brightDescripImg2En from '../assets/images/en/bright-productDetail-2.webp?url';
-import brightDescripImg2Ja from '../assets/images/ja/bright-productDetail-2.webp?url';
+import brightDescripImg2Ja from '../assets/images/ja/bright-productDetail-2.png?url';
 import brightDescripImg3Ko from '../assets/images/kr/bright-productDetail-3.webp?url';
 import brightDescripImg3En from '../assets/images/en/bright-productDetail-3.webp?url';
-import brightDescripImg3Ja from '../assets/images/ja/bright-productDetail-3.webp?url';
+import brightDescripImg3Ja from '../assets/images/ja/bright-productDetail-3.png?url';
 
 // decaf 이미지 =================
 import decafThumbImg from '../assets/images/decaf-thumbImg-300-300.png?url';
@@ -35,13 +35,13 @@ import decafProductImg from '../assets/images/decaf-productImg-656-656.png?url';
 import decafPackage from '../assets/images/decaf_package.webp?url';
 import decafDescripImg1Ko from '../assets/images/kr/decaf-productDetail-1.webp?url';
 import decafDescripImg1En from '../assets/images/en/decaf-productDetail-1.webp?url';
-import decafDescripImg1Ja from '../assets/images/ja/decaf-productDetail-1.webp?url';
+import decafDescripImg1Ja from '../assets/images/ja/decaf-productDetail-1.png?url';
 import decafDescripImg2Ko from '../assets/images/kr/decaf-productDetail-2.webp?url';
 import decafDescripImg2En from '../assets/images/en/decaf-productDetail-2.webp?url';
-import decafDescripImg2Ja from '../assets/images/ja/decaf-productDetail-2.webp?url';
+import decafDescripImg2Ja from '../assets/images/ja/decaf-productDetail-2.png?url';
 import decafDescripImg3Ko from '../assets/images/kr/decaf-productDetail-3.webp?url';
 import decafDescripImg3En from '../assets/images/en/decaf-productDetail-3.webp?url';
-import decafDescripImg3Ja from '../assets/images/ja/decaf-productDetail-3.webp?url';
+import decafDescripImg3Ja from '../assets/images/ja/decaf-productDetail-3.png?url';
 
 // daily 이미지 =================
 import dailyThumbImg from '../assets/images/daily-thumbImg-300-300.png?url';
@@ -52,10 +52,10 @@ import dailyDescripImg1En from '../assets/images/en/daily-productDetail-1.png?ur
 import dailyDescripImg1Ja from '../assets/images/ja/daily-productDetail-1.png?url';
 import dailyDescripImg2Ko from '../assets/images/kr/daily-productDetail-2.webp?url';
 import dailyDescripImg2En from '../assets/images/en/daily-productDetail-2.webp?url';
-import dailyDescripImg2Ja from '../assets/images/ja/daily-productDetail-2.webp?url';
+import dailyDescripImg2Ja from '../assets/images/ja/daily-productDetail-2.png?url';
 import dailyDescripImg3Ko from '../assets/images/kr/daily-productDetail-3.webp?url';
 import dailyDescripImg3En from '../assets/images/en/daily-productDetail-3.webp?url';
-import dailyDescripImg3Ja from '../assets/images/ja/daily-productDetail-3.webp?url';
+import dailyDescripImg3Ja from '../assets/images/ja/daily-productDetail-3.png?url';
 
 import { getProductsCore } from './productsCore';
 
