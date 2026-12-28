@@ -66,6 +66,7 @@ export const en = {
     h1: 'NEWED Drip Bag Coffee, 3-Edition Set — skip the predictable present and give a unique gift that feels good the moment it\'s received.',
     p: 'The crowd-pleasing Deep Edition makes a birthday gift anyone will enjoy, the refreshingly fruity Bright Edition is a light everyday pick-me-up, and the no-compromise Decaf Edition is an easy housewarming gift for under ₩20,000.',
     sectionTitle: 'A range of coffees to recharge your joy',
+    purchaseNotice: 'Available for purchase only via KakaoTalk Gift.',
   },
 
   instagram: {

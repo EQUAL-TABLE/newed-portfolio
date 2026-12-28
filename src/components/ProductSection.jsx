@@ -28,6 +28,8 @@ export default function ProductSection({ dict }) {
           <span className="product-more-text">제품 더 알아보기</span>
         </a> */}
       </div>
+      
+      <p className="purchase-notice">{dict.productsPage.purchaseNotice}</p>
     </section>
   )
 }

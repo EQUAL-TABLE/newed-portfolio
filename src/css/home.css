@@ -157,6 +157,12 @@
     justify-content: center;
 }
 
+.purchase-notice {
+    font-size: 13px;
+    color: #767676;
+    margin-top: 0.5rem;
+}
+
 /* product grid */
 .products {
     display: grid;

@@ -72,6 +72,7 @@ export const ko = {
     h1: '뉴드 드립백 커피 3종 세트 — 뻔한 선물 말고 받는 순간 기분이 좋아지는 유니크한 선물을 하세요.',
     p: '누구나 좋아하는 호불호 없는 딥 에디션으로 모두가 좋아하는 생일선물 & 싱그러운 과일향의 브라이트 에디션으로 일상의 기분을 전환시키는 가벼운 선물 & 한계를 넘어선 디카페인 에디션으로 1만원대 부담없는 집들이 선물까지',
     sectionTitle: '즐거움을 충전하는 다양한 제품',
+    purchaseNotice: '※ 모든 제품의 구매는 「카카오톡 선물하기」에서만 가능합니다.',
   },
 
   instagram: {
@@ -150,7 +151,7 @@ export const ko = {
           foodType: '커피',
           netWeight: '40g (10g×4ea)',
           expiry: '별도표시일까지',
-          packaging: '외포장(종이), 내포장(PE), 여과지(PE+PET), 클립(PP)',
+          packaging: '외포장(종이), 내포장(PE), 여과지(PP+PET), 클립(PP)',
           returnPlace: '구입처',
           reportNo: '201803724661964',
           manufacturer: '뉴지코리아(주) 경기도 파주시 탄현면 소리개길 114',
@@ -189,7 +190,7 @@ export const ko = {
           foodType: '커피',
           netWeight: '40g (10g×4ea)',
           expiry: '별도표시일까지',
-          packaging: '외포장(종이), 내포장(PE), 여과지(PE+PET), 클립(PP)',
+          packaging: '외포장(종이), 내포장(PE), 여과지(PP+PET), 클립(PP)',
           returnPlace: '구입처',
           reportNo: '201803724661965',
           manufacturer: '뉴지코리아(주) 경기도 파주시 탄현면 소리개길 114',
@@ -201,7 +202,7 @@ export const ko = {
             {
               name: '뉴드 드립백 브라이트 에디션',
               ingredients:
-                '커피 98.3%(브라질), 합성향료 1.7%(리치향, 복숭아향, 라즈베리향, 사인머스캣향, 오렌지향, 바닐라향)',
+                '커피 98.3%(브라질), 합성향료 1.7%(리치향, 복숭아향, 라즈베리향, 샤인머스캣향, 오렌지향, 바닐라향)',
             },
           ],
         },
@@ -229,7 +230,7 @@ export const ko = {
           foodType: '커피',
           netWeight: '40g (10g×4ea)',
           expiry: '별도표시일까지',
-          packaging: '외포장(종이), 내포장(PE), 여과지(PE+PET), 클립(PP)',
+          packaging: '외포장(종이), 내포장(PE), 여과지(PP+PET), 클립(PP)',
           returnPlace: '구입처',
           reportNo: '201803724661989',
           manufacturer: '뉴지코리아(주) 경기도 파주시 탄현면 소리개길 114',
@@ -272,7 +273,7 @@ export const ko = {
         labeling: {
           foodType: '커피',
           expiry: '별도표시일까지',
-          packaging: '외포장(종이), 내포장(PE), 여과지(PE+PET), 클립(PP)',
+          packaging: '외포장(종이), 내포장(PE), 여과지(PP+PET), 클립(PP)',
           returnPlace: '구입처',
           manufacturer: '뉴지코리아(주) 경기도 파주시 탄현면 소리개길 114',
           distributor: '(주)이퀄테이블 서울특별시 종로구 종로 6, 5층 7호',
@@ -383,46 +384,46 @@ export const ko = {
 
   seo: {
     home: {
-      title: '뉴드 NEWED | 즐거운 순간엔 선명하게 맛있는 스페셜티 드립백 커피',
+      title: '뉴드 | 선물하기 좋은 가향 드립백 커피 | NEWED',
       description:
         '즐거운 순간엔 선명하게 맛있는 뉴드 NEWED, 한 모금에 바로 리프레쉬 되는 세상에 없던 새로운 커피',
       image: '/OGimage.png',
     },
     brand: {
-      title: '뉴드 NEWED | 브랜드 소개 | 즐거운 순간엔 선명하게 맛있는 스페셜티 드립백 커피',
+      title: '뉴드 | 브랜드 소개 | 즐거운 순간엔 선명하게 맛있는 스페셜티 드립백 커피 | NEWED',
       description:
         '프랑스에 커피가 처음 닿은 도시, 마르세유. 뉴드는 마르세유 커피하우스가 처음 깨운 선명한 감각과 그 새로움을 있는 그대로 즐기던 마르세유 사람들의 자유로운 직관에서 영감을 받았습니다. 우리는 그 시절의 낭만을 현대적으로 재해석해 선명한 즐거움을 선사합니다.',
     },
     productsPage: {
-      title: '뉴드 NEWED | 제품 소개 | 즐거운 순간엔 선명하게 맛있는 스페셜티 드립백 커피 에디션',
+      title: '뉴드 | 제품 소개 | 1만원대·3만원대 커피 선물 | NEWED ',
       description:
         '누구나 좋아할 직관적인 맛과 향의 뉴드 드립백 커피 — 달콤 고소한 딥 에디션, 싱그러운 브라이트 에디션, 카페인 중독을 벗어날 디카페인 에디션까지',
     },
     returnPolicy: {
-      title: '뉴드 NEWED | 반품·환불 정책',
+      title: '뉴드 | 반품·환불 정책 | NEWED',
       description: '뉴드 반품·환불 및 교환 안내. 배송·교환·반품 문의 070-7954-3783.',
     },
     products: {
       deep: {
-        title: '뉴드 NEWED | 딥에디션 | 누구나 사랑하는 Sweet & Nutty의 딥 에디션 드립백 커피',
+        title: '뉴드 | 딥에디션 | 초콜릿·쿠키향 가향 드립백 커피 선물 | NEWED',
         description:
           '달콤 고소한 Sweet & Nutty 풍미의 드립백 커피 2종, 오랑주쇼콜라와 크리미넛. 14,000원대로 부담 없이 건네는 커피 선물, 뉴드 딥 에디션.',
         image: '/og-deep.png',
       },
       bright: {
-        title: '뉴드 NEWED | 브라이트에디션 | 싱그러운 과일의 향을 극대화한 Fruity & Rich의 브라이트 에디션 드립백 커피',
+        title: '뉴드 | 브라이트에디션 | 과일향 가향 드립백 커피 선물 | NEWED',
         description:
           '싱그러운 과일향의 Fruity & Rich 풍미의 드립백 커피 2종, 리치소르베와 피치멜바. 14,000원대로 가볍게 건네는 커피 선물, 뉴드 브라이트 에디션.',
         image: '/og-bright.png',
       },
       decaf: {
-        title: '뉴드 NEWED | 디카페에디션 | 디카페인 커피의 한계를 넘어선 Chocolate & Tea의 디카페인 에디션 드립백 커피',
+        title: '뉴드 | 디카페인에디션 | 디카페인 드립백 커피 선물 | NEWED',
         description:
           '카페인 부담 없이 즐기는 Chocolate & Tea 풍미의 디카페인 드립백 커피 2종, 피스타치오가나슈와 애프리콧아뜰리에. 14,000원대 커피 선물, 뉴드 디카페인 에디션.',
         image: '/og-decaf.png',
       },
       daily: {
-        title: '뉴드 NEWED | 데일리컬렉션 | 다양한 6가지 맛을 한번에 즐길 수 있는 데일리 컬렉션 드립백 커피',
+        title: '뉴드 | 데일리컬렉션 | 6가지 맛 드립백 커피 선물세트 | NEWED',
         description:
           '다양한 6가지 맛을 한번에 즐길 수 있는 컬렉션, 주는 순간의 설렘과 받는 순간의 기쁨이 가득한 선물로, 한 해 동안 전하지 못했던 고마운 마음을 건네보세요',
         image: '/og-daily.png',
