@@ -75,7 +75,7 @@ export default function Header({ pathname = '/', dict }) {
   const menu = [
     { label: dict.nav.brand, to: localizedPath(dict.locale, '/brand'), menuName: 'brand' },
     { label: dict.nav.product, to: localizedPath(dict.locale, '/products'), menuName: 'product' }, // 제품 목록 페이지(내부)
-    { label: dict.nav.event, href: 'https://www.instagram.com/p/Dg6VnrXpdso/', external: true, kind: 'instagram' }, // 인스타그램
+    { label: dict.nav.event, href: 'https://www.instagram.com/newed_official/', external: true, kind: 'instagram' }, // 인스타그램
   ]
 
   return (
