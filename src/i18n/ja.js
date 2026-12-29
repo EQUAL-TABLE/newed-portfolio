@@ -47,6 +47,7 @@ export const ja = {
     arrowNext: '次へ',
     slides: [
       { id: 'slide-5', headline: 'DAILY <br /> COLLECTION', caption: 'デイリーコレクションで感謝の気持ちを' },
+      { id: 'slide-1', headline: '', caption: '' },
       { id: 'slide-2', headline: 'FIRST SIP <br />THAT FEELING', caption: '口の中に広がる鮮やかな喜び' },
       { id: 'slide-3', headline: 'JUST TASTE', caption: '楽しいひとときを二倍に' },
       { id: 'slide-4', headline: 'DECAF EDITION', caption: '限界を超えたデカフェコーヒー' },

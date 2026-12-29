@@ -4,7 +4,7 @@
 // 교체하면 됩니다(이 파일의 import 경로/코드는 그대로 둬도 됨).
 import slideMainKo from '../assets/images/kr/slideMain-kakao-615-615-0.png?url'
 import slideMainEn from '../assets/images/en/slideMain-kakao-615-615-0.png?url'
-import slideMainJa from '../assets/images/ja/slideMain-kakao-615-615-0.png?url'
+import slideMainJa from '../assets/images/ja/slideMain-Qoo10-615-615-0.png?url'
 
 import slideImg1Ko from '../assets/images/kr/deep-slide-615-615.png?url'
 import slideImg1En from '../assets/images/en/deep-slide-615-615.png?url'
